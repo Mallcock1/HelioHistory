@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://heliohistory.org/schema/event.schema.json",
+  "$id": "https://heliohistory.org/data/event.schema.json",
   "title": "SpaceWeatherEvent",
   "description": "A single catalogued space weather event in the HelioHistory database. This schema is the canonical, language-neutral contract for the dataset; src/lib/types.ts mirrors it for the TypeScript app.",
   "type": "object",

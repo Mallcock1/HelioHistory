@@ -5,6 +5,8 @@ events over the last ~14,000 years, with an interactive timeline, comparison
 and analysis tools, and downloadable, machine-readable data. CI checks every
 cited DOI against CrossRef.
 
+Live at **[heliohistory.org](https://heliohistory.org)**.
+
 Supported by [Hoplon Space](https://www.hoplonspace.com/), which promotes the
 project. Authorship and editorial control stay with the project and its
 contributors.

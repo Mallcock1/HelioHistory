@@ -22,6 +22,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://heliohistory.org"),
   title: "HelioHistory – A space weather living archive",
   description: `An open catalogue of ${EVENTS.length} major space weather events over the last 14,000 years, with geomagnetic indices, impacts and sources, and free JSON and CSV downloads.`,
 };
