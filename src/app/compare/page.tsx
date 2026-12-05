@@ -5,7 +5,7 @@ import { EVENTS } from "@/data/events";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 import { PHENOMENON_CONFIG, G_SCALE_LABELS } from "@/lib/types";
-import { formatEventDate, getEventColor, isEstimated, ESTIMATED_HINT } from "@/lib/timeline-utils";
+import { formatEventDate, getEventColor, isEstimated, ESTIMATED_HINT, formatKp } from "@/lib/timeline-utils";
 import OverlayChart, { OVERLAY_COLORS } from "@/components/charts/OverlayChart";
 import { getEventTimeSeries } from "@/data/timeseries";
 
@@ -93,12 +93,12 @@ export default function ComparePage() {
 
   return (
     <div className="h-screen w-screen flex flex-col overflow-hidden">
-      <NavBar eventCount={EVENTS.length} />
+      <NavBar />
 
       <div className="flex-1 overflow-auto p-8 space-y-6">
         <div>
           <h2 className="heading-display text-xl text-foreground mb-1">
-            Event Comparison
+            Compare events
           </h2>
           <p className="text-sm text-foreground/55">
             Select up to 4 events to compare side-by-side.
@@ -163,6 +163,7 @@ export default function ComparePage() {
               <ComparisonRow
                 label="Peak Kp"
                 values={selectedEvents.map((e) => e.peakKp)}
+                format={(v) => formatKp(v as number | null)}
                 estimated={selectedEvents.map((e) => isEstimated(e, "peakKp"))}
               />
               <ComparisonRow
@@ -175,6 +176,12 @@ export default function ComparePage() {
                 values={selectedEvents.map((e) => e.cmeSpeedKmS)}
                 estimated={selectedEvents.map((e) => isEstimated(e, "cmeSpeedKmS"))}
                 format={(v) => (v !== null ? `${v} km/s` : "–")}
+              />
+              <ComparisonRow
+                label="CME Transit"
+                values={selectedEvents.map((e) => e.transitHours ?? null)}
+                estimated={selectedEvents.map((e) => isEstimated(e, "transitHours"))}
+                format={(v) => (v !== null ? `${v}h` : "–")}
               />
               <ComparisonRow
                 label="Solar Wind"
@@ -234,7 +241,7 @@ export default function ComparePage() {
               return (
                 <div>
                   <h3 className="text-xs uppercase tracking-wider text-foreground/55 mb-1">
-                    Time Series Comparison
+                    Time series comparison
                   </h3>
                   <p className="text-xs text-foreground/60 mb-3">
                     Shared axes; time is measured from each storm&apos;s own peak so
@@ -274,7 +281,7 @@ export default function ComparePage() {
             {/* Impact comparison */}
             <div>
               <h3 className="text-xs uppercase tracking-wider text-foreground/55 mb-3">
-                Impact Summary
+                Impact summary
               </h3>
               <div className="flex border-b border-overlay/5 pb-2">
                 <div className="w-36 flex-none" />

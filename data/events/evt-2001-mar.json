@@ -14,8 +14,8 @@
   "phenomena": [
     {
       "type": "geomag_storm",
-      "subtype": "G5",
-      "details": "Extreme geomagnetic storm with Dst ~ −387 nT, one of the strongest of Solar Cycle 23."
+      "subtype": "G4",
+      "details": "Severe geomagnetic storm with Dst ~ −387 nT, one of the strongest of Solar Cycle 23."
     },
     {
       "type": "solar_flare",
@@ -24,25 +24,25 @@
     },
     {
       "type": "cme",
-      "details": "Fast halo CME, speed ~1000 km/s."
+      "details": "Fast halo CME, speed ~940 km/s."
     }
   ],
-  "noaaGScale": 5,
-  "noaaSScale": 2,
+  "noaaGScale": 4,
+  "noaaSScale": 1,
   "noaaRScale": 3,
   "peakDst": -387,
-  "peakKp": 9,
-  "peakAp": 246,
+  "peakKp": 8.67,
+  "peakAp": 300,
   "peakAE": 3200,
   "flareClass": "X1.7",
-  "cmeSpeedKmS": 1000,
+  "cmeSpeedKmS": 942,
   "solarWindSpeedPeak": 800,
   "bzMin": -40,
-  "protonFluxPeak": 500,
+  "protonFluxPeak": 35,
   "solarCycleNumber": 23,
   "cyclePhase": "maximum",
   "sourceActiveRegion": "AR 9393",
-  "sunspotNumberDaily": 175,
+  "sunspotNumberDaily": 300,
   "impacts": [
     {
       "sector": "power",
@@ -84,6 +84,6 @@
       "keyFinding": "Catalogue of solar and interplanetary sources of all Dst ≤ −100 nT storms 1996–2005, including the 31 March 2001 storm."
     }
   ],
-  "summary": "The March 2001 geomagnetic storm (Dst ~ −387 nT) was one of the strongest events of Solar Cycle 23, driven by an X1.7 flare from AR 9393, producing aurora visible at latitudes below 30° and causing widespread GIC effects in power grids.",
-  "description": "On March 29, 2001, an X1.7 flare from active region AR 9393 launched a fast halo CME (~1000 km/s) that drove an extreme geomagnetic storm reaching Dst ~ −387 nT on March 31. The storm was one of the most intense of Solar Cycle 23 and occurred during the cycle maximum when solar activity was at its peak. Aurora was visible at latitudes below 30° across both hemispheres. Power grid operators in North America, Europe, and Australasia detected elevated GIC levels and activated protective measures. The event contributed to the growing body of data used to improve geomagnetic storm forecasting and GIC prediction models."
+  "summary": "The geomagnetic storm of March 31, 2001 (Dst ~ −387 nT), one of the strongest of Solar Cycle 23, followed an X1.7 flare and halo CME from AR 9393; aurora was seen at latitudes below 30° and power grids recorded elevated GICs.",
+  "description": "On March 29, 2001, an X1.7 flare from active region AR 9393 launched a fast halo CME (~940 km/s) that drove a severe geomagnetic storm reaching Dst ~ −387 nT on March 31. The storm was one of the most intense of Solar Cycle 23. Aurora was visible at latitudes below 30° across both hemispheres. Power grid operators in North America, Europe, and Australasia detected elevated GIC levels and activated protective measures."
 }

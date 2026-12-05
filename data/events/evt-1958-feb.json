@@ -27,22 +27,23 @@
   "noaaRScale": null,
   "peakDst": -426,
   "peakKp": 9,
-  "peakAp": 295,
+  "peakAp": 400,
   "peakAE": null,
   "flareClass": null,
-  "cmeSpeedKmS": null,
+  "cmeSpeedKmS": 1600,
+  "transitHours": 28.3,
   "solarWindSpeedPeak": null,
   "bzMin": null,
   "protonFluxPeak": null,
   "solarCycleNumber": 19,
   "cyclePhase": "maximum",
   "sourceActiveRegion": null,
-  "sunspotNumberDaily": 200,
+  "sunspotNumberDaily": 242,
   "impacts": [
     {
       "sector": "aurora",
       "location": "Global",
-      "description": "Extremely vivid aurora observed worldwide at very low latitudes; widely photographed and reported in newspapers across both hemispheres.",
+      "description": "Aurora observed worldwide at very low latitudes; widely photographed and reported in newspapers in both hemispheres.",
       "severity": "extreme"
     },
     {
@@ -63,8 +64,19 @@
       "year": 1964,
       "journal": "Planetary and Space Science",
       "keyFinding": "Used the February 1958 storm among others to develop the substorm concept and characterise the morphology of extreme geomagnetic disturbances."
+    },
+    {
+      "doi": "10.1007/s41116-022-00033-8",
+      "title": "Extreme solar events",
+      "authors": "Cliver, E. W., Schrijver, C. J., Shibata, K., Usoskin, I. G.",
+      "year": 2022,
+      "journal": "Living Reviews in Solar Physics",
+      "keyFinding": "Table 5 (fast-transit events, reproduced from Gopalswamy et al. 2005) lists a flare-to-sudden-commencement transit of 28.3 h and an inferred CME speed of 1,600 km/s for this event."
     }
   ],
-  "summary": "The February 1958 storm (Dst ~ −426 nT), occurring near the peak of Solar Cycle 19, produced worldwide aurora and severe radio blackouts, contributing to the foundational dataset for understanding extreme geomagnetic storms.",
-  "description": "In February 1958, near the peak of Solar Cycle 19, another extreme geomagnetic storm drove the Dst index to approximately −426 nT. Like the September 1957 event, this storm benefited from the enhanced observing infrastructure of the International Geophysical Year. The aurora was spectacular, photographed and reported from latitudes well below 30° in both hemispheres. HF radio communications were severely disrupted worldwide. This storm, along with the September 1957 event, contributed significantly to Akasofu's development of the substorm concept and to the broader understanding of magnetospheric dynamics during extreme conditions."
+  "summary": "The February 1958 storm (Dst ~ −426 nT), occurring near the peak of Solar Cycle 19, produced worldwide aurora and severe radio blackouts.",
+  "description": "On February 11, 1958, near the peak of Solar Cycle 19, another extreme geomagnetic storm drove the Dst index to approximately −426 nT. Like the September 1957 event, it was recorded by the expanded observing network of the International Geophysical Year. The aurora was photographed and reported from low latitudes in both hemispheres. HF radio communications were severely disrupted worldwide. IGY all-sky camera records from this period underpinned Akasofu's (1964) model of the auroral substorm.",
+  "estimatedFields": [
+    "cmeSpeedKmS"
+  ]
 }

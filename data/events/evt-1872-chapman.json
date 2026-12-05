@@ -16,7 +16,7 @@
     {
       "type": "geomag_storm",
       "subtype": "G5+",
-      "details": "One of the most extreme geomagnetic storms on record; estimated Dst approximately −834 nT from contemporary magnetogram analysis."
+      "details": "One of the most extreme geomagnetic storms on record; minimum Dst conservatively estimated at −834 nT or lower from contemporary magnetogram analysis."
     },
     {
       "type": "cme",
@@ -42,14 +42,14 @@
   "impacts": [
     {
       "sector": "aurora",
-      "location": "Global – Bombay, Cairo, Colombia, Caribbean",
-      "description": "Aurora observed at remarkably low latitudes including Bombay (India, ~10° magnetic latitude), Shanghai, Egypt, Colombia, and the Caribbean, making it one of the widest aurora displays in recorded history.",
+      "location": "Global – Bombay, Cairo, Shanghai, Caribbean",
+      "description": "Aurora observed at low latitudes including Bombay (India, ~10° magnetic latitude), Shanghai, Egypt and the Caribbean, making it one of the widest aurora displays in recorded history.",
       "severity": "extreme"
     },
     {
       "sector": "communications",
       "location": "Global",
-      "description": "Worldwide telegraph disruptions reported across Europe, North America, India, and Australia; some telegraph lines operated on geomagnetically induced currents alone with batteries disconnected.",
+      "description": "Telegraph disruptions reported widely, including in Europe, India and Egypt; some telegraph lines reportedly operated on geomagnetically induced currents alone with batteries disconnected.",
       "severity": "severe"
     }
   ],
@@ -66,8 +66,8 @@
       "keyFinding": "Estimated Dst of approximately −834 nT from contemporary magnetograms and compiled global aurora reports down to ~10° magnetic latitude, confirming this as one of the most extreme geomagnetic storms on record."
     }
   ],
-  "summary": "The February 1872 Chapman-Silverman storm, with an estimated Dst of approximately −834 nT, produced aurora visible as far south as Bombay (India) at ~10° magnetic latitude, rivaling the Carrington Event in intensity and ranking among the most extreme geomagnetic storms in recorded history.",
-  "description": "On February 4, 1872, an extreme geomagnetic storm struck Earth during the descending phase of Solar Cycle 11. Contemporary magnetograms from multiple observatories, analysed by Hayakawa et al. (2023), indicate a Dst of approximately −834 nT, making this one of the most intense storms in the instrumental record. Aurora was observed at extraordinarily low latitudes including Bombay (India), Shanghai, Egypt, Colombia, and Caribbean islands, with magnetic latitude reaching as low as ~10°. Telegraph systems worldwide experienced severe disruptions, with some lines reportedly operating on geomagnetically induced currents alone. The event had been previously underappreciated relative to the 1859 Carrington Event but recent reanalysis has established it as a comparable or near-comparable storm.",
+  "summary": "The February 1872 Chapman-Silverman storm, with a conservatively estimated minimum Dst of −834 nT or lower, produced aurora visible as far south as Bombay (India) at ~10° magnetic latitude, rivalling the Carrington Event in intensity and ranking among the most extreme geomagnetic storms in recorded history.",
+  "description": "On February 4, 1872, an extreme geomagnetic storm struck Earth during the descending phase of Solar Cycle 11. Contemporary magnetograms from multiple observatories, analysed by Hayakawa et al. (2023), allow a conservative minimum Dst estimate of −834 nT or lower, making this one of the most intense storms in the instrumental record. Aurora was observed at low latitudes including Bombay (India), Shanghai, Egypt and Caribbean islands, with magnetic latitude reaching as low as ~10°. Telegraph systems worldwide experienced severe disruptions, with some lines reportedly operating on geomagnetically induced currents alone. The event had been previously underappreciated relative to the 1859 Carrington Event but recent reanalysis has established it as a comparable or near-comparable storm.",
   "estimatedFields": [
     "peakDst",
     "peakKp",

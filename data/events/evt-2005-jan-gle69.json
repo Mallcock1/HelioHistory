@@ -16,7 +16,7 @@
     {
       "type": "gle",
       "subtype": "GLE #69",
-      "details": "GLE #69 on January 20, 2005; the largest ground-level enhancement since February 1956 (GLE #5), with neutron monitor increases exceeding 4800% at South Pole station."
+      "details": "GLE #69 on January 20, 2005; the largest ground-level enhancement since February 1956 (GLE #5), with neutron monitor count-rate increases of up to ~4200% at sea level (Bieber et al. 2013)."
     },
     {
       "type": "solar_flare",
@@ -30,37 +30,38 @@
     },
     {
       "type": "radio_blackout",
-      "subtype": "R4",
-      "details": "Severe radio blackout from the X7.1 flare."
+      "subtype": "R3",
+      "details": "Strong (R3) radio blackout from the X7.1 flare."
     }
   ],
-  "noaaGScale": 3,
+  "noaaGScale": 4,
   "noaaSScale": 3,
   "noaaRScale": 3,
-  "peakDst": -105,
-  "peakKp": 7,
-  "peakAp": 60,
+  "peakDst": -103,
+  "peakKp": 8,
+  "peakAp": 207,
   "peakAE": null,
   "flareClass": "X7.1",
-  "cmeSpeedKmS": 2500,
+  "cmeSpeedKmS": 3242,
+  "transitHours": 34.6,
   "solarWindSpeedPeak": 900,
   "bzMin": -15,
   "protonFluxPeak": 1860,
   "solarCycleNumber": 23,
   "cyclePhase": "descending",
   "sourceActiveRegion": "AR 10720",
-  "sunspotNumberDaily": 60,
+  "sunspotNumberDaily": 65,
   "impacts": [
     {
       "sector": "aviation",
       "location": "Global, especially polar routes",
-      "description": "Extreme radiation dose rates at aviation altitudes; the FAA issued a rare space weather advisory. Airline crews on polar routes would have received significant radiation exposure without rerouting. Transpolar flights were widely diverted.",
+      "description": "Elevated radiation dose rates at aviation altitudes, particularly on polar routes; some transpolar flights were diverted.",
       "severity": "extreme"
     },
     {
       "sector": "communications",
       "location": "Global",
-      "description": "Severe HF radio blackout across the sunlit hemisphere from the X7.1 flare; polar cap absorption persisted for days due to the intense SEP event.",
+      "description": "Strong (R3) HF radio blackout across the sunlit hemisphere from the X7.1 flare; polar cap absorption persisted for days due to the intense SEP event.",
       "severity": "severe"
     },
     {
@@ -83,6 +84,9 @@
       "keyFinding": "Spaceship Earth neutron-monitor analysis of the giant 20 January 2005 ground-level enhancement, the largest since 1956."
     }
   ],
-  "summary": "GLE #69 on January 20, 2005 was the largest ground-level enhancement since 1956 (GLE #5), driven by an X7.1 flare from AR 10720. The South Pole neutron monitor recorded increases exceeding 4800%, prompting extreme aviation radiation alerts and widespread flight diversions from polar routes.",
-  "description": "On January 20, 2005, an X7.1 flare from AR 10720 produced GLE #69 – the largest ground-level enhancement since February 1956. The South Pole neutron monitor recorded a count rate increase exceeding 4800%, indicating an extraordinarily hard and intense relativistic proton spectrum. The FAA issued a rare space weather advisory, and airlines worldwide diverted polar route flights to lower latitudes to reduce crew and passenger radiation exposure. The associated SEP event reached S3 (strong) levels by >10 MeV proton flux (peaking near 1860 pfu), but its exceptionally hard, relativistic spectrum produced the largest GLE since 1956. Despite the extreme radiation storm, the geomagnetic storm was relatively moderate (Dst ~ −105 nT), illustrating that radiation storms and geomagnetic storms can be decoupled. The event remains one of the benchmark events for aviation radiation exposure planning."
+  "summary": "GLE #69 on January 20, 2005 was the largest ground-level enhancement since 1956 (GLE #5), driven by an X7.1 flare from AR 10720. Sea-level neutron monitors recorded count-rate increases of up to ~4200%, and some polar-route flights were diverted.",
+  "description": "On January 20, 2005, an X7.1 flare from AR 10720 produced GLE #69, the largest ground-level enhancement since February 1956. Sea-level neutron monitors recorded count-rate increases of up to ~4200% (Bieber et al. 2013), indicating a hard and intense relativistic proton spectrum. Some airlines diverted polar-route flights to lower latitudes. The associated SEP event reached S3 (strong) levels by >10 MeV proton flux (peaking near 1860 pfu), but its hard, relativistic spectrum produced the largest GLE since 1956. The geomagnetic storm was comparatively moderate (Dst ~ −103 nT).",
+  "estimatedFields": [
+    "cmeSpeedKmS"
+  ]
 }

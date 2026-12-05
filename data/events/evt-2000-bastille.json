@@ -20,17 +20,17 @@
     },
     {
       "type": "cme",
-      "details": "Full-halo CME at ~1800 km/s; arrival at Earth approximately 28 hours after the flare."
+      "details": "Full-halo CME at ~1700 km/s; arrival at Earth approximately 28 hours after the flare."
     },
     {
       "type": "geomag_storm",
       "subtype": "G5",
-      "details": "Dst −301 nT, Kp 9 on July 15; G5 storm.",
+      "details": "Dst −300 nT, Kp 9 on July 15; G5 storm.",
       "peakTime": "2000-07-15T23:00:00Z"
     },
     {
       "type": "sep",
-      "subtype": "S3",
+      "subtype": "S4",
       "details": "Large proton event; proton flux >10 MeV reached ~24,000 pfu."
     },
     {
@@ -42,19 +42,20 @@
   "noaaGScale": 5,
   "noaaSScale": 4,
   "noaaRScale": 3,
-  "peakDst": -301,
+  "peakDst": -300,
   "peakKp": 9,
-  "peakAp": 246,
+  "peakAp": 400,
   "peakAE": 4000,
   "flareClass": "X5.7",
-  "cmeSpeedKmS": 1800,
+  "cmeSpeedKmS": 1674,
+  "transitHours": 28.6,
   "solarWindSpeedPeak": 1050,
   "bzMin": -55,
   "protonFluxPeak": 24000,
   "solarCycleNumber": 23,
   "cyclePhase": "maximum",
   "sourceActiveRegion": "AR 9077",
-  "sunspotNumberDaily": 190,
+  "sunspotNumberDaily": 213,
   "impacts": [
     {
       "sector": "satellite",
@@ -66,7 +67,7 @@
     {
       "sector": "aurora",
       "location": "United States, Europe",
-      "description": "Aurora visible across the continental US as far south as Texas and Florida (~25–30° N); brilliant displays reported across all of Europe and most of the Northern Hemisphere.",
+      "description": "Aurora visible across the continental US as far south as Texas and Florida (~25–30° N); displays reported across Europe and most of the Northern Hemisphere.",
       "severity": "moderate"
     },
     {
@@ -98,6 +99,6 @@
       "keyFinding": "Neutron-monitor analysis of GLE 59 (14 July 2000) and GLE 70 (13 December 2006), deriving their spectra and anisotropy."
     }
   ],
-  "summary": "The Bastille Day event of July 14, 2000 – an X5.7 flare with a 1800 km/s CME and resulting G5 storm (Dst −301 nT) – was the defining space weather event of Solar Cycle 23's maximum, disabling multiple spacecraft and producing aurora visible across the continental United States.",
-  "description": "On July 14, 2000 – Bastille Day – active region AR 9077 unleashed an X5.7 solar flare at 10:24 UT, producing a full-halo CME at ~1800 km/s. The CME arrived at Earth approximately 28 hours later, initiating a G5 geomagnetic storm with a peak Dst of −301 nT and Kp 9 on July 15. The associated SEP event (S4-class, 24,000 pfu at >10 MeV) and ground-level enhancement (GLE #59) added to the multi-hazard nature of the event. Multiple spacecraft experienced anomalies, including GOES, ACE (which briefly entered safe mode), and several commercial geostationary satellites. Aurora was observed from Florida and Texas in the United States and across all of Europe. The Bastille Day event served as a key calibration event for space weather forecasting models and highlighted the multi-hazard complexity of extreme solar events at cycle maximum."
+  "summary": "The Bastille Day event of July 14, 2000 (an X5.7 flare, a ~1700 km/s halo CME and a G5 storm with Dst −300 nT) caused anomalies on multiple spacecraft and aurora visible across the continental United States.",
+  "description": "On July 14, 2000 (Bastille Day), active region AR 9077 produced an X5.7 solar flare at 10:24 UT, producing a full-halo CME at ~1700 km/s. The CME arrived at Earth approximately 28 hours later, initiating a G5 geomagnetic storm with a peak Dst of −300 nT and Kp 9 on July 15. The associated SEP event (S4-class, 24,000 pfu at >10 MeV) was accompanied by a ground-level enhancement (GLE #59). Multiple spacecraft experienced anomalies, including GOES, ACE (which briefly entered safe mode), and several commercial geostationary satellites. Aurora was observed from Florida and Texas in the United States and across Europe."
 }

@@ -15,12 +15,12 @@
     {
       "type": "geomag_storm",
       "subtype": "G4",
-      "details": "Severe geomagnetic storm with Dst ~ −205 nT (May 4 main phase of a two-step storm) during the ascending phase of Solar Cycle 23, followed by an exceptional weeks-long relativistic-electron enhancement and a transient new radiation belt."
+      "details": "Severe geomagnetic storm with Dst ~ −205 nT (May 4 main phase of a two-step storm) during the ascending phase of Solar Cycle 23, followed by a weeks-long relativistic-electron enhancement and a transient new radiation belt."
     },
     {
       "type": "solar_flare",
-      "subtype": "M-class",
-      "details": "M-class flare activity preceding the storm."
+      "subtype": "X-class",
+      "details": "X1.1 flare (13:31 UT, May 2) that launched the halo CME driving the storm."
     },
     {
       "type": "cme",
@@ -29,13 +29,14 @@
   ],
   "noaaGScale": 4,
   "noaaSScale": null,
-  "noaaRScale": null,
+  "noaaRScale": 3,
   "peakDst": -205,
-  "peakKp": 8,
-  "peakAp": 150,
+  "peakKp": 8.67,
+  "peakAp": 300,
   "peakAE": null,
-  "flareClass": "M",
-  "cmeSpeedKmS": 800,
+  "flareClass": "X1.1",
+  "cmeSpeedKmS": 938,
+  "transitHours": 36.7,
   "solarWindSpeedPeak": 700,
   "bzMin": -22,
   "protonFluxPeak": null,
@@ -47,7 +48,7 @@
     {
       "sector": "satellite",
       "location": "Geostationary orbit",
-      "description": "The May 4 storm produced an intense, multi-week enhancement of relativistic (>MeV) 'killer' electrons and a transient new radiation belt, sharply raising the deep-dielectric-charging hazard for satellites at GEO. The widely publicised Galaxy IV failure on May 19 occurred during this elevated-electron period, but the operator's investigation attributed it to tin-whisker short circuits in the spacecraft control processor; a space-weather contribution was hypothesised (Baker 1998) but never established.",
+      "description": "The May 4 storm produced an intense, multi-week enhancement of relativistic (>MeV) 'killer' electrons and a transient new radiation belt, sharply raising the deep-dielectric-charging hazard for satellites at GEO. The widely publicised Galaxy IV failure on May 19 occurred during this elevated-electron period, but the failure was later attributed to tin-whisker short circuits in the spacecraft control processor; a space-weather contribution was hypothesised (Baker 1998) but never established.",
       "severity": "moderate"
     },
     {
@@ -70,6 +71,6 @@
       "keyFinding": "Raised the hypothesis that the disturbed space environment of May 1998 contributed to the Galaxy IV failure; the operator later attributed the failure to tin whiskers."
     }
   ],
-  "summary": "The May 4, 1998 geomagnetic storm (Dst ~ −205 nT) and its exceptional weeks-long relativistic-electron enhancement created a transient new radiation belt and a sustained satellite-charging hazard. The famous Galaxy IV pager-satellite failure two weeks later is often linked to this period but was officially attributed to tin whiskers, not space weather.",
-  "description": "In early May 1998, during the ascending phase of Solar Cycle 23, a two-step geomagnetic storm peaked on May 4 with Dst ~ −205 nT. The storm drove an exceptional enhancement of relativistic (>MeV) electrons in the outer magnetosphere and produced a transient new radiation belt that kept the 'killer electron' environment elevated for roughly six weeks – a sustained internal-charging hazard for geostationary satellites. The period is best known for the PanAmSat Galaxy IV failure on May 19, which knocked out roughly 80% of US pagers (about 45 million) and disrupted broadcast and data feeds, making it one of the most publicly visible satellite failures of the era. However, the failure occurred about two weeks after the storm peak, and the manufacturer's investigation attributed it to tin-whisker short circuits in the spacecraft control processor rather than to the space environment; the space-weather contribution, raised by Baker (1998), was never established. The episode is notable both as a genuine extreme relativistic-electron event and as a cautionary case in the difficulty of attributing satellite anomalies."
+  "summary": "The May 4, 1998 geomagnetic storm (Dst ~ −205 nT) and the weeks-long relativistic-electron enhancement that followed created a transient new radiation belt and a sustained satellite-charging hazard. The Galaxy IV pager-satellite failure two weeks later is often linked to this period but was later attributed to tin whiskers, not space weather.",
+  "description": "In early May 1998, during the ascending phase of Solar Cycle 23, a two-step geomagnetic storm peaked on May 4 with Dst ~ −205 nT. The storm drove a strong enhancement of relativistic (>MeV) electrons in the outer magnetosphere and produced a transient new radiation belt that kept the 'killer electron' environment elevated for roughly six weeks, a sustained internal-charging hazard for geostationary satellites. The period is best known for the PanAmSat Galaxy IV failure on May 19, which cut service to an estimated 80–90% of the roughly 40–45 million US pagers (contemporary press estimates) and disrupted broadcast and data feeds. However, the failure occurred about two weeks after the storm peak, and it was later attributed to tin-whisker short circuits in the spacecraft control processor rather than to the space environment; the space-weather contribution, raised by Baker (1998), was never established."
 }

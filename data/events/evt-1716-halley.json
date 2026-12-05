@@ -38,7 +38,7 @@
     {
       "sector": "cultural",
       "location": "England and Europe",
-      "description": "Edmond Halley published a Royal Society paper describing the aurora of 6 March 1716 and attempting a physical (magnetic) explanation. Because England had seen essentially no major aurorae through the decades of the Maunder Minimum, the brilliant display caused widespread public alarm and excitement, and effectively marked the return of the aurora as solar activity recovered.",
+      "description": "Edmond Halley published a Royal Society paper describing the aurora of 6 March 1716 and attempting a physical (magnetic) explanation. Because England had seen essentially no major aurorae through the decades of the Maunder Minimum, the display caused widespread public alarm and excitement, and came as aurorae returned with the recovery of solar activity.",
       "severity": "minor"
     }
   ],
@@ -55,6 +55,6 @@
       "keyFinding": "Halley's firsthand scientific account of the March 1716 aurora and one of the first attempts to explain the phenomenon, recorded as aurorae returned at the end of the Maunder Minimum."
     }
   ],
-  "summary": "The great aurora of 6 March 1716, described by Edmond Halley in a famous Royal Society paper, stunned an England that had seen almost no aurorae through the decades of the Maunder Minimum, marking the return of solar activity.",
-  "description": "On the night of 6 March 1716 (Old Style; 17 March in the modern calendar), a brilliant aurora spread across the skies of England and continental Europe. It caused considerable public alarm, because the long decades of the Maunder Minimum had left much of the population having never seen a great auroral display. Edmond Halley, then in his late fifties, observed it himself and published a detailed account in the Philosophical Transactions of the Royal Society, proposing that the lights were related to the Earth's magnetism, an early step toward understanding the aurora's physical cause. The event is a cultural and scientific landmark marking the recovery of solar activity from the Maunder Minimum."
+  "summary": "The great aurora of 6 March 1716, described by Edmond Halley in a Royal Society paper, alarmed an England that had seen almost no aurorae through the decades of the Maunder Minimum, and came as solar activity recovered.",
+  "description": "On the night of 6 March 1716 (Old Style; 17 March in the modern calendar), a bright aurora spread across the skies of England and continental Europe. It caused considerable public alarm, because the long decades of the Maunder Minimum had left much of the population having never seen a great auroral display. Edmond Halley, then in his late fifties, observed it himself and published a detailed account in the Philosophical Transactions of the Royal Society, proposing that the lights were related to the Earth's magnetism, an early step toward understanding the aurora's physical cause."
 }

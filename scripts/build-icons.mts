@@ -1,5 +1,5 @@
 /**
- * Generates the site icons from the nav-bar sun mark:
+ * Generates the site icons from the brand mark (src/lib/brand-mark.ts):
  *   src/app/icon.svg        - favicon for modern browsers (any size)
  *   src/app/icon.png        - 32x32 fallback
  *   src/app/apple-icon.png  - 180x180 for iOS home screens
@@ -9,39 +9,21 @@
  *   npx tsx scripts/build-icons.mts
  *
  * Next.js App Router picks these up by filename convention and emits the
- * <link rel="icon"> tags automatically. The mark is a simplified version of
- * NavBar's SunIcon: same gradients and palette, larger body and four bolder
- * rays so it still reads at 16 px.
+ * <link rel="icon"> tags automatically. The nav bar renders the same mark.
  */
 import { writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
+import { BRAND_MARK_SVG } from "../src/lib/brand-mark.ts";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const appDir = join(__dirname, "..", "src", "app");
 
-const rays = [0, 90, 180, 270]
-  .map((deg) => {
-    const a = (deg * Math.PI) / 180;
-    const x1 = (20 + 13 * Math.cos(a)).toFixed(2);
-    const y1 = (20 + 13 * Math.sin(a)).toFixed(2);
-    const x2 = (20 + 19 * Math.cos(a)).toFixed(2);
-    const y2 = (20 + 19 * Math.sin(a)).toFixed(2);
-    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>`;
-  })
-  .join("\n  ");
-
-const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
-  <defs>
-    <radialGradient id="corona"><stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
-    <radialGradient id="body"><stop offset="0%" stop-color="#fbbf24"/><stop offset="60%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#d97706"/></radialGradient>
-    <radialGradient id="core"><stop offset="0%" stop-color="#fef3c7"/><stop offset="100%" stop-color="#fbbf24" stop-opacity="0.6"/></radialGradient>
-  </defs>
-  <circle cx="20" cy="20" r="20" fill="url(#corona)" opacity="0.5"/>
-  ${rays}
-  <circle cx="20" cy="20" r="11.5" fill="url(#body)"/>
-  <circle cx="20" cy="20" r="5.5" fill="url(#core)"/>
+// The mark's artwork sits in y 8-37 of its 40x40 box; crop to a square
+// around it so the favicon uses the full tile.
+const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 4.6 36 36">
+${BRAND_MARK_SVG}
 </svg>
 `;
 

@@ -15,7 +15,7 @@
     {
       "type": "solar_flare",
       "subtype": "X17.0",
-      "details": "X17.0 flare on September 7, 2005 from AR 10808 – the fifth largest flare in the GOES record at the time."
+      "details": "X17.0 flare on September 7, 2005 from AR 10808, the fifth largest flare in the GOES record at the time."
     },
     {
       "type": "solar_flare",
@@ -25,7 +25,7 @@
     {
       "type": "geomag_storm",
       "subtype": "G4",
-      "details": "Strong geomagnetic storm with Dst ~ −139 nT on September 11."
+      "details": "Severe geomagnetic storm with Dst ~ −139 nT on September 11."
     },
     {
       "type": "sep",
@@ -34,26 +34,27 @@
     },
     {
       "type": "radio_blackout",
-      "subtype": "R5",
-      "details": "Extreme R5 radio blackout from the X17 flare – one of the strongest HF disruptions of SC23."
+      "subtype": "R4",
+      "details": "Severe R4 radio blackout from the X17 flare, one of the strongest HF disruptions of SC23."
     }
   ],
   "noaaGScale": 4,
   "noaaSScale": 3,
   "noaaRScale": 4,
   "peakDst": -139,
-  "peakKp": 8,
-  "peakAp": 120,
+  "peakKp": 7.67,
+  "peakAp": 179,
   "peakAE": null,
   "flareClass": "X17.0",
-  "cmeSpeedKmS": 2200,
+  "cmeSpeedKmS": 2257,
+  "transitHours": 30.0,
   "solarWindSpeedPeak": 800,
   "bzMin": -20,
   "protonFluxPeak": 1880,
   "solarCycleNumber": 23,
   "cyclePhase": "descending",
   "sourceActiveRegion": "AR 10808",
-  "sunspotNumberDaily": 60,
+  "sunspotNumberDaily": 58,
   "impacts": [
     {
       "sector": "communications",
@@ -95,6 +96,6 @@
       "keyFinding": "Analysed the successive flares and CMEs from AR 10808 in September 2005, part of the sequence that included the X17 flare of 7 September."
     }
   ],
-  "summary": "The September 2005 storm sequence featured an X17.0 flare – one of the largest in the GOES record – that caused a severe R4 radio blackout, along with multiple X-class flares from AR 10808, significant SEP events, and a G4 geomagnetic storm, demonstrating the continued vigour of Solar Cycle 23 during its descending phase.",
-  "description": "In September 2005, AR 10808 produced a remarkable sequence of major solar eruptions during the descending phase of Solar Cycle 23. The X17.0 flare on September 7 was one of the five largest flares in the GOES record and caused a severe R4 radio blackout – near-complete HF absorption across the entire sunlit hemisphere. An X6.2 flare followed on September 9. The associated CMEs drove a G4 geomagnetic storm with Dst ~ −139 nT and a significant SEP event. The event sequence demonstrated that the descending phase of the solar cycle can produce extremely powerful individual flares even as overall activity declines, and it contributed to the 'extended maximum' character of Solar Cycle 23."
+  "summary": "The September 2005 storm sequence featured an X17.0 flare, one of the largest in the GOES record, that caused a severe R4 radio blackout, along with multiple X-class flares from AR 10808, significant SEP events, and a G4 geomagnetic storm.",
+  "description": "In September 2005, AR 10808 produced a sequence of major solar eruptions during the descending phase of Solar Cycle 23. The X17.0 flare on September 7 was one of the five largest flares in the GOES record and caused a severe R4 radio blackout, with near-complete HF absorption across the entire sunlit hemisphere. An X6.2 flare followed on September 9. The associated CMEs drove a G4 geomagnetic storm with Dst ~ −139 nT and a significant SEP event."
 }

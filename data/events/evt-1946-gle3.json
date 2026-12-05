@@ -15,13 +15,12 @@
   "phenomena": [
     {
       "type": "gle",
-      "subtype": "GLE #1",
-      "details": "First recognised ground-level enhancement, recorded at Cheltenham and Climax neutron monitors. Established the GLE catalogue.",
-      "peakTime": "1946-07-25T09:00:00Z"
+      "subtype": "GLE #3",
+      "details": "Third ground-level enhancement on record, recorded by Forbush's ionisation chambers at Cheltenham, Christchurch and Godhavn (and by a chamber at Manchester). Forbush (1946) used it, with the increases of 28 February and 7 March 1942 (GLE #1 and #2), to propose a solar origin for all three."
     },
     {
       "type": "solar_flare",
-      "details": "Associated large solar flare; detailed observations limited for this period."
+      "details": "Associated large solar flare near central meridian (22N, 15E), H-alpha onset ~16:15 UT (Shea & Smart 2019)."
     },
     {
       "type": "sep",
@@ -36,7 +35,8 @@
   "peakAp": null,
   "peakAE": null,
   "flareClass": null,
-  "cmeSpeedKmS": null,
+  "cmeSpeedKmS": 1631,
+  "transitHours": 27.6,
   "solarWindSpeedPeak": null,
   "bzMin": null,
   "protonFluxPeak": null,
@@ -48,7 +48,7 @@
     {
       "sector": "aviation",
       "location": "High latitudes",
-      "description": "Elevated radiation dose to aircraft passengers and crew at high altitudes; not recognised as a hazard at the time but now understood to represent a significant radiation environment (no proton-flux measurements exist for 1946, so no NOAA S-scale is assigned).",
+      "description": "Elevated radiation at aircraft altitudes at high latitudes, not recognised as a hazard at the time (no proton-flux measurements exist for 1946, so no NOAA S-scale is assigned).",
       "severity": "moderate"
     }
   ],
@@ -71,8 +71,20 @@
       "year": 2019,
       "journal": "Proceedings of 36th International Cosmic Ray Conference — PoS(ICRC2019)",
       "keyFinding": "Re-examined the first five ground-level events (1942–1956), including 25 July 1946 (GLE 3), using the original ionisation-chamber records."
+    },
+    {
+      "doi": "10.1007/s41116-022-00033-8",
+      "title": "Extreme solar events",
+      "authors": "Cliver, E. W., Schrijver, C. J., Shibata, K., Usoskin, I. G.",
+      "year": 2022,
+      "journal": "Living Reviews in Solar Physics",
+      "keyFinding": "Table 5 (fast-transit events, reproduced from Gopalswamy et al. 2005) lists a flare-to-sudden-commencement transit of 27.6 h and an inferred CME speed of 1,631 km/s for this event, taking flare onset at 15:04 UT."
     }
   ],
-  "summary": "The 25 July 1946 solar cosmic-ray increase – GLE #3 in the modern catalogue, after the two 1942 events – was recorded by Scott Forbush's ionisation chambers and helped establish that the Sun can accelerate particles to GeV energies.",
-  "description": "Scott Forbush's ionisation chambers at Cheltenham (Maryland), Christchurch (New Zealand) and Godhavn (Greenland) registered a sudden increase in cosmic-ray intensity on 25 July 1946, following a large solar flare. Together with the two increases of 28 February and 7 March 1942, Forbush (1946) argued the particles came from the Sun – the first identification of solar cosmic rays. The three events are numbered GLE #1, #2 and #3 in the modern ground-level enhancement catalogue, which by 2025 exceeded 75 events; the 1946 event is the third, not the first, and predates the neutron-monitor era (Climax, the first monitor, opened in 1951). Its scientific significance lies not in its intensity – later GLEs have been far larger – but in establishing that solar energetic particles can reach ground level."
+  "summary": "The 25 July 1946 solar cosmic-ray increase (GLE #3 in the modern catalogue, after the two 1942 events) was recorded by Scott Forbush's ionisation chambers and helped establish that the Sun can accelerate particles to GeV energies.",
+  "description": "Scott Forbush's ionisation chambers at Cheltenham (Maryland), Christchurch (New Zealand) and Godhavn (Greenland) registered a sudden increase in cosmic-ray intensity on 25 July 1946, following a large solar flare. The two 1942 increases had been recorded but not attributed to the Sun; with this third event, Forbush (1946) proposed that all three were caused by charged particles from the Sun, the first identification of solar cosmic rays. The three events are numbered GLE #1, #2 and #3 in the modern ground-level enhancement catalogue, which by 2025 exceeded 75 events. The 1946 event predates neutron monitors and was recorded only by ionisation chambers. Later GLEs have been far larger.",
+  "estimatedFields": [
+    "cmeSpeedKmS",
+    "transitHours"
+  ]
 }

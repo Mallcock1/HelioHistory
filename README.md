@@ -1,25 +1,22 @@
 # HelioHistory
 
-**A space weather living archive**: an open catalogue of major space weather
-events, from the extreme solar particle events of the last Ice Age to modern
-superstorms, with an interactive timeline, cross-event analytics, and
-downloadable, machine-readable data.
+**A space weather living archive**: an open catalogue of 57 major space weather
+events over the last ~14,000 years, with an interactive timeline, comparison
+and analysis tools, and downloadable, machine-readable data. CI checks every
+cited DOI against CrossRef.
 
-> Status: early development. The catalogue holds 57 events spanning
-> ~14,000 years; every reference is resolved against CrossRef in CI.
-
-Powered by [Hoplon Space](https://www.hoplonspace.com/), which hosts and
-publicises the project. Authorship and editorial control stay with the project
-and its contributors.
+Supported by [Hoplon Space](https://www.hoplonspace.com/), which promotes the
+project. Authorship and editorial control stay with the project and its
+contributors.
 
 ## What's here
 
-- **A curated dataset** of major space weather events with geomagnetic indices,
+- A curated dataset of major space weather events with geomagnetic indices,
   solar context, impacts, and scientific references. See [`data/`](data/).
-- **A web app** (Next.js) to explore it: timeline, event detail, side-by-side
-  comparison, and cross-event analytics. Values reconstructed for
+- A web app (Next.js) with a timeline, event detail pages, side-by-side
+  comparison and cross-event analysis. Values reconstructed for
   pre-instrumental events are marked ≈.
-- **Open downloads**: the full dataset as JSON and CSV, plus a JSON Schema.
+- Open downloads: the full dataset as JSON and CSV, plus a JSON Schema.
 
 ## Using the data
 
@@ -66,12 +63,12 @@ npm run build           # validate + build data, then build the app
 Corrections and new events are welcome. Start with
 [CONTRIBUTING.md](CONTRIBUTING.md). In short: edit or add a JSON file under
 `data/events/`, run `npm run data:validate`, cite your sources in `papers[]`
-with DOIs, and open a pull request. CI validates every change, including
-resolving each DOI.
+with DOIs, and open a pull request. CI validates every change and checks each
+DOI against CrossRef.
 
 ## Licensing
 
-This project is **dual-licensed**:
+This project is dual-licensed:
 
 - **Code** (app, scripts, schema, tooling): [MIT](LICENSE).
 - **Dataset** (`data/`, `public/data/`): [CC BY 4.0](LICENSE-DATA).

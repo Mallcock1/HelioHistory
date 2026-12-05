@@ -111,7 +111,10 @@ for (const file of files) {
   const kp = data.peakKp as number | null;
   const g = data.noaaGScale as number | null;
   if (g !== null && kp !== null) {
-    const gFromKp = kp >= 9 ? 5 : kp >= 8 ? 4 : kp >= 7 ? 3 : kp >= 6 ? 2 : kp >= 5 ? 1 : 0;
+    // Kp is stored in thirds (8.33 = 8+, 8.67 = 9-). NOAA: G5 is Kp 9o only;
+    // G4 is Kp 8 "including a 9-"; lower levels take the whole Kp class (8- is 8).
+    const kpClass = Math.round(kp);
+    const gFromKp = kp >= 9 ? 5 : kpClass >= 8 ? 4 : kpClass >= 7 ? 3 : kpClass >= 6 ? 2 : kpClass >= 5 ? 1 : 0;
     if (gFromKp !== g) errors.push(`${file}: noaaGScale G${g} but peakKp ${kp} implies G${gFromKp}`);
   }
   const pfu = data.protonFluxPeak as number | null;

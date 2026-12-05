@@ -15,16 +15,16 @@
   "phenomena": [
     {
       "type": "geomag_storm",
-      "subtype": "G5",
+      "subtype": "G4",
       "details": "Intense geomagnetic storm (the great low-latitude aurora of January 25-26); Dcx/Dst estimated at approximately −336 nT (Hayakawa et al. 2021)."
     }
   ],
-  "noaaGScale": 5,
+  "noaaGScale": 4,
   "noaaSScale": null,
   "noaaRScale": null,
   "peakDst": -336,
-  "peakKp": 9,
-  "peakAp": null,
+  "peakKp": 8.67,
+  "peakAp": 300,
   "peakAE": null,
   "flareClass": null,
   "cmeSpeedKmS": null,
@@ -39,7 +39,7 @@
     {
       "sector": "aurora",
       "location": "Global",
-      "description": "Spectacular aurora visible worldwide at very low latitudes, widely reported in newspapers across Europe, North America, and Asia.",
+      "description": "Aurora visible worldwide at very low latitudes (down to ~30° magnetic latitude), widely reported in newspapers across Europe, North America, and Asia.",
       "severity": "extreme"
     },
     {
@@ -51,11 +51,11 @@
     {
       "sector": "cultural",
       "location": "Europe",
-      "description": "The intense red glow was widely mistaken for fires: fire brigades were called out in several cities (including around London and in Austria) to blazes that turned out to be the aurora, and the New York Times of 26 January 1938 ran 'Aurora Borealis Startles Europe; People Flee in Fear, Call Firemen.' Some Roman Catholics identify the display with the 'night illumined by an unknown light' foretold in the Second Secret of Fatima, and it is popularly remembered as the 'Fatima Storm' - a cultural interpretation, not a scientific claim.",
+      "description": "The intense red glow was widely mistaken for fires: fire brigades were reportedly called out in several European cities to blazes that turned out to be the aurora, and the New York Times of 26 January 1938 (p. 25) reported people in Europe fleeing in fear and calling firemen. Some Roman Catholics identify the display with the 'night illumined by an unknown light' foretold in the Second Secret of Fatima, and it is popularly remembered as the 'Fatima Storm'. This is a cultural interpretation, not a scientific claim.",
       "severity": "minor"
     }
   ],
-  "auroraLowestLatitude": 28,
+  "auroraLowestLatitude": 29.9,
   "timeSeries": [],
   "images": [],
   "papers": [
@@ -68,8 +68,8 @@
       "keyFinding": "Reconstructed the January 1938 storm sequence from magnetograms and auroral reports, estimating a minimum Dst of about −336 nT and an auroral oval reaching unusually low latitudes."
     }
   ],
-  "summary": "The January 1938 great aurora storm produced one of the most spectacular worldwide aurora displays of the 20th century, with aurora visible at magnetic latitudes below 30° during an intense geomagnetic storm (Dst ~ −336 nT) just after Solar Cycle 17 maximum.",
-  "description": "On January 25–26, 1938, a powerful geomagnetic storm struck Earth during the descending phase of Solar Cycle 17 (which peaked in 1937). The storm produced an estimated Dst of approximately −336 nT (Hayakawa et al. 2021) and drove aurora visible at remarkably low latitudes across both hemispheres. (A smaller storm had occurred earlier in the month around January 16–17.) Newspaper reports from across Europe, North America, and Asia described vivid red and green aurora. The intense red glow was widely mistaken for distant fires, prompting calls to fire brigades in several European cities - the New York Times of 26 January 1938 ran 'Aurora Borealis Startles Europe; People Flee in Fear, Call Firemen.' Radio communications were severely disrupted, and telegraph systems experienced interference. Occurring just before the outbreak of World War II, the storm is culturally remembered by some Roman Catholics as the 'night illumined by an unknown light' foretold in the Second Secret of Fatima - hence its popular name, the 'Fatima Storm' - a religious interpretation rather than a scientific claim.",
+  "summary": "The January 1938 great aurora storm produced one of the most widely seen aurora displays of the 20th century, with aurora visible down to about 30° magnetic latitude during an intense geomagnetic storm (Dst ~ −336 nT) just after Solar Cycle 17 maximum.",
+  "description": "The geomagnetic storm of January 25–26, 1938 came in the descending phase of Solar Cycle 17 (which peaked in 1937). Hayakawa et al. (2021) estimate its intensity at Dcx ≈ −336 nT, and aurora was seen down to about 30° magnetic latitude in both hemispheres. It was the third storm of the month: a smaller one (Dcx ≈ −171 nT) peaked on January 17 and one of comparable size (Dcx ≈ −328 nT) on January 22. Newspaper reports from across Europe, North America, and Asia described red and green aurora. The intense red glow was widely mistaken for distant fires, prompting calls to fire brigades in several European cities; the New York Times of 26 January 1938 (p. 25) reported that the aurora had startled Europe. Radio communications were severely disrupted, and telegraph systems experienced interference. Occurring just before the outbreak of World War II, the storm is culturally remembered by some Roman Catholics as the 'night illumined by an unknown light' foretold in the Second Secret of Fatima, hence its popular name, the 'Fatima Storm'. This is a religious interpretation rather than a scientific claim.",
   "estimatedFields": [
     "peakDst"
   ]

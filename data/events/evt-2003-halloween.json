@@ -20,7 +20,7 @@
     },
     {
       "type": "cme",
-      "details": "Multiple fast CMEs: ~2000 km/s on Oct 28, ~2029 km/s on Oct 29. Compound CME arrivals at Earth Oct 29–30."
+      "details": "Multiple fast CMEs: ~2459 km/s on Oct 28, ~2029 km/s on Oct 29. Compound CME arrivals at Earth Oct 29–30."
     },
     {
       "type": "geomag_storm",
@@ -31,7 +31,7 @@
     {
       "type": "sep",
       "subtype": "S4",
-      "details": "Multiple major SEP events; GLE #65 (Oct 28) and GLE #66 (Oct 29). Proton flux >10 MeV reached 29,000+ pfu."
+      "details": "Multiple major SEP events; GLE #65 (Oct 28), GLE #66 (Oct 29) and GLE #67 (Nov 2). Proton flux >10 MeV peaked at 29,500 pfu on Oct 29."
     },
     {
       "type": "radio_blackout",
@@ -44,36 +44,37 @@
   "noaaRScale": 4,
   "peakDst": -383,
   "peakKp": 9,
-  "peakAp": 204,
+  "peakAp": 400,
   "peakAE": 4000,
   "flareClass": "X17.2",
-  "cmeSpeedKmS": 2029,
+  "cmeSpeedKmS": 2459,
+  "transitHours": 19.2,
   "solarWindSpeedPeak": 1850,
   "bzMin": -57,
-  "protonFluxPeak": 29000,
+  "protonFluxPeak": 29500,
   "solarCycleNumber": 23,
   "cyclePhase": "descending",
   "sourceActiveRegion": "AR 10486",
-  "sunspotNumberDaily": 292,
+  "sunspotNumberDaily": 250,
   "impacts": [
     {
       "sector": "satellite",
       "location": "Earth orbit",
-      "description": "ADEOS-2 (Advanced Earth Observing Satellite-2) suffered permanent failure, a loss of approximately $640M. Over 47 satellites reported anomalies. Envisat lost 12 instruments temporarily. MARIE Mars radiation experiment on Mars Odyssey permanently failed.",
+      "description": "Japan's ADEOS-2 (Advanced Earth Observing Satellite-2, Midori-II), developed for about ¥70 billion (~$640M), was lost in late October; space weather was suspected as a major contributor. About 59% of NASA's Earth and space science missions reported effects. The MARIE radiation experiment on Mars Odyssey permanently failed.",
       "severity": "extreme",
       "economicCostUsd": 640000000
     },
     {
       "sector": "power",
       "location": "Malmö, Sweden",
-      "description": "A 50-minute power outage affected 50,000 customers in Malmö, Sweden on October 30, caused by GIC-induced relay misoperation in the regional power grid.",
+      "description": "A power outage of up to about an hour affected about 50,000 customers in Malmö, Sweden on October 30, caused by GIC-induced relay misoperation in the regional power grid.",
       "severity": "moderate",
       "durationHours": 1
     },
     {
       "sector": "aviation",
       "location": "Trans-polar routes",
-      "description": "FAA rerouted flights away from polar routes for multiple days due to HF radio blackouts and elevated radiation; airlines reported increased dose rates at high-altitude routes even at mid-latitudes.",
+      "description": "Airlines rerouted more than a dozen flights and restricted polar routes and altitudes over several days because of HF radio blackouts and elevated radiation; the FAA issued its first-ever solar radiation advisory, suggesting lower altitudes for flights above 35° latitude.",
       "severity": "moderate",
       "durationHours": 72
     },
@@ -105,6 +106,6 @@
       "keyFinding": "Analysed the geomagnetically induced currents of 29–31 October 2003 and their relation to the Malmö, Sweden power outage."
     }
   ],
-  "summary": "The October–November 2003 Halloween Storms were a multi-week barrage of extreme solar activity – including an X17.2 flare, Dst −383 nT, GLE #65, #66 and #67, and 47+ satellite anomalies – representing the most comprehensive space weather event complex of the Space Age.",
-  "description": "From October 19 through November 3, 2003, active region AR 10486 (the largest sunspot group in over a decade) produced a relentless series of major flares and CMEs near Solar Cycle 23's descending phase. The October 28 X17.2 flare and subsequent ~2000 km/s CME drove a G5 storm on October 30 (Dst −383 nT). The October 29 X10 flare added GLE #66. The sequence closed with the November 4 X28+ flare, catalogued as its own event. Over 47 satellites suffered anomalies, including the permanent loss of Japan's ADEOS-2 (~$640M). Sweden's Malmö experienced a 50-minute power outage affecting 50,000 customers. The FAA rerouted polar aviation for days. Aurora was visible at 25–30° N latitude on multiple nights. The Halloween Storms became the single most studied space weather event complex and revealed critical gaps in infrastructure protection that have driven policy reforms ever since."
+  "summary": "The October–November 2003 Halloween Storms were a multi-week sequence of extreme solar activity, including an X17.2 flare, a Dst of −383 nT, GLEs #65, #66 and #67, and effects on about 59% of NASA's science spacecraft.",
+  "description": "From October 19 through November 3, 2003, active region AR 10486 (the largest sunspot group in over a decade) produced a series of major flares and CMEs during Solar Cycle 23's descending phase. The ~2460 km/s CME from the October 28 X17.2 flare drove a G5 storm on October 29 (Dst −353 nT). The October 29 X10 flare added GLE #66, and its CME drove a second, deeper storm on October 30 (Dst −383 nT). The sequence closed with the November 4 X28+ flare, catalogued as its own event. About 59% of NASA's Earth and space science missions reported effects, and Japan's ADEOS-2 (~$640M) was lost. Sweden's Malmö experienced a power outage of up to about an hour affecting about 50,000 customers. Airlines rerouted polar flights over several days, and the FAA issued its first solar radiation advisory. Aurora was visible at 25–30° N latitude on multiple nights."
 }

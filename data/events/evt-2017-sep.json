@@ -26,7 +26,7 @@
     {
       "type": "geomag_storm",
       "subtype": "G4",
-      "details": "Dst −142 nT on September 7–8; Kp 8−. G4 storm."
+      "details": "Dst −148 nT on September 7–8; Kp 8+. G4 storm."
     },
     {
       "type": "sep",
@@ -36,48 +36,49 @@
     {
       "type": "gle",
       "subtype": "GLE #72",
-      "details": "First GLE of Solar Cycle 24; associated with the September 10 X8.2 flare and limb-directed CME."
+      "details": "Second GLE of Solar Cycle 24, after GLE #71 on 17 May 2012; associated with the September 10 X8.2 flare and limb-directed CME."
     },
     {
       "type": "radio_blackout",
       "subtype": "R3",
-      "details": "Multiple R3 radio blackouts during the flare sequence; R3–R4 on September 6 during X9.3."
+      "details": "Multiple R3 radio blackouts during the flare sequence, including during the X9.3 (September 6) and X8.2 (September 10) flares."
     }
   ],
   "noaaGScale": 4,
   "noaaSScale": 3,
   "noaaRScale": 3,
-  "peakDst": -142,
-  "peakKp": 8,
-  "peakAp": 106,
+  "peakDst": -148,
+  "peakKp": 8.33,
+  "peakAp": 236,
   "peakAE": 2800,
   "flareClass": "X9.3",
   "cmeSpeedKmS": 1571,
+  "transitHours": 35.2,
   "solarWindSpeedPeak": 762,
   "bzMin": -31,
   "protonFluxPeak": 1000,
   "solarCycleNumber": 24,
   "cyclePhase": "descending",
   "sourceActiveRegion": "AR 12673",
-  "sunspotNumberDaily": 132,
+  "sunspotNumberDaily": 88,
   "impacts": [
     {
       "sector": "navigation",
       "location": "Puerto Rico, Caribbean, Florida",
-      "description": "GNSS positioning was disturbed during the flare and storm phases, adding to the difficulties of concurrent Hurricane Irma response operations – a compound disaster scenario.",
+      "description": "GNSS positioning was disturbed during the flare and storm phases, adding to the difficulties of concurrent Hurricane Irma response operations.",
       "severity": "severe",
       "durationHours": 24
     },
     {
       "sector": "communications",
       "location": "Global (sunlit hemisphere)",
-      "description": "R3–R4 radio blackouts disrupted HF aviation communications; emergency frequencies were impacted during multiple hurricane landfalls (Irma, Jose) in the Caribbean.",
+      "description": "R3 radio blackouts disrupted HF aviation communications; emergency frequencies used during the Hurricane Irma and Jose response in the Caribbean were affected.",
       "severity": "severe",
       "durationHours": 12
     },
     {
       "sector": "aurora",
-      "location": "Northern and Southern United States",
+      "location": "Northern United States, Southern Hemisphere",
       "description": "Aurora visible across northern US states (Pacific Northwest, Midwest) and in the Southern Hemisphere.",
       "severity": "moderate"
     },
@@ -110,6 +111,6 @@
       "keyFinding": "Quantified the ionospheric, GNSS and HF-propagation impacts of the 6 September 2017 X-class flares."
     }
   ],
-  "summary": "The September 2017 storm sequence – featuring the X9.3 flare (largest of Solar Cycle 24), GLE #72, and a G4 geomagnetic storm – disrupted HF radio communications used in Hurricane Irma emergency response in the Caribbean, illustrating the compound risk of space and terrestrial weather disasters.",
-  "description": "Active region AR 12673 was the most productive flare-producing region of the weak Solar Cycle 24, generating an X2.2 and then an X9.3 flare (the cycle's largest) on September 6, 2017, followed by an X8.2 on September 10. The CME from the X9.3 event arrived September 7–8 and drove a G4 storm (Dst −142 nT, Kp 8). A major SEP event and GLE #72 – only the second GLE of the weak Cycle 24, after GLE #71 in May 2012 – accompanied the September 10 X8.2. The flares' radio blackouts degraded HF communications in the Caribbean while Hurricane Irma was making landfall, and GNSS positioning was disturbed during the flare and storm phases. This compound disaster scenario – extreme space weather superimposed on a major tropical cyclone emergency – illustrated a major gap in infrastructure resilience planning. HF emergency communications, relied upon as a backup when terrestrial networks fail during hurricanes, were themselves disrupted by the solar radio blackouts."
+  "summary": "The September 2017 storm sequence, featuring the X9.3 flare (largest of Solar Cycle 24), GLE #72 and a G4 geomagnetic storm, disrupted HF radio communications used in the Hurricane Irma emergency response in the Caribbean.",
+  "description": "Active region AR 12673 was the most productive flare-producing region of the weak Solar Cycle 24, generating an X2.2 and then an X9.3 flare (the cycle's largest) on September 6, 2017, followed by an X8.2 on September 10. The CME from the X9.3 event arrived September 7–8 and drove a G4 storm (Dst −148 nT, Kp 8+). A major SEP event and GLE #72 (only the second GLE of the weak Cycle 24, after GLE #71 in May 2012) accompanied the September 10 X8.2. The flares' radio blackouts degraded HF communications in the Caribbean while Hurricane Irma was making landfall, and GNSS positioning was disturbed during the flare and storm phases. HF emergency communications, relied upon as a backup when terrestrial networks fail during hurricanes, were disrupted by the solar radio blackouts."
 }

@@ -20,7 +20,7 @@
     {
       "type": "sep",
       "subtype": "S4+",
-      "details": "Extreme SEP event; estimated proton flux at ~>10 pfu at >10 MeV was ~1.5×10⁵ pfu. Fastest ever interplanetary shock transit to Earth: ~14.6 hours.",
+      "details": "Extreme SEP event; >10 MeV proton flux exceeded ~7×10⁴ pfu (Knipp et al. 2018). Fastest recorded interplanetary shock transit to Earth: ~14.6 hours.",
       "peakTime": "1972-08-04T21:00:00Z"
     },
     {
@@ -30,7 +30,7 @@
     },
     {
       "type": "cme",
-      "details": "Fastest CME transit of the 20th century: Earth arrival ~14.6 hours after flare onset, implying CME speed ~2850 km/s."
+      "details": "Fastest recorded CME transit: Earth arrival ~14.6 hours after flare onset, implying an average transit speed of ~2850 km/s."
     }
   ],
   "noaaGScale": 5,
@@ -38,28 +38,29 @@
   "noaaRScale": 5,
   "peakDst": -125,
   "peakKp": 9,
-  "peakAp": 236,
+  "peakAp": 400,
   "peakAE": null,
   "flareClass": "X20",
-  "cmeSpeedKmS": 2850,
+  "cmeSpeedKmS": 2847,
+  "transitHours": 14.6,
   "solarWindSpeedPeak": 1600,
   "bzMin": -45,
-  "protonFluxPeak": 86000,
+  "protonFluxPeak": 70000,
   "solarCycleNumber": 20,
   "cyclePhase": "descending",
   "sourceActiveRegion": "McMath 11976",
-  "sunspotNumberDaily": 148,
+  "sunspotNumberDaily": 120,
   "impacts": [
     {
       "sector": "biological",
       "location": "Trans-lunar space",
-      "description": "Occurred in the 5-month window between Apollo 16 (April 1972) and Apollo 17 (December 1972). Astronauts in transit to or on the lunar surface would have received a lethal or incapacitating radiation dose; the SEP fluence exceeded the 30-day dose limit by a factor of ~10.",
+      "description": "Occurred in the 5-month window between Apollo 16 (April 1972) and Apollo 17 (December 1972). NCRP Report No. 98 estimated that a crew on the lunar surface would have received about 6 Sv (600 rem) to the skin and 1.3 Sv (130 rem) to the blood-forming organs, a serious hazard without prompt access to shelter.",
       "severity": "extreme"
     },
     {
       "sector": "military",
       "location": "Vietnam, Gulf of Tonkin",
-      "description": "The intense magnetic field fluctuations triggered the magnetic influence fuzes of approximately 4,000 US Navy sea mines that had been laid in Vietnamese waters, causing them to detonate spontaneously – effectively clearing the minefield.",
+      "description": "Dozens of US Navy Destructor sea mines laid south of Hai Phong, North Vietnam, detonated almost simultaneously on 4 August; the US Navy attributed the detonations to the storm's magnetic perturbations (Knipp et al. 2018).",
       "severity": "severe"
     },
     {
@@ -87,10 +88,18 @@
       "year": 2018,
       "journal": "Space Weather",
       "keyFinding": "Documented the ~14.6-hour Sun-to-Earth transit of the 4 August 1972 CME, the associated proton event, and the detonation of US Navy sea mines off Vietnam."
+    },
+    {
+      "doi": "10.1007/s41116-022-00033-8",
+      "title": "Extreme solar events",
+      "authors": "Cliver, E. W., Schrijver, C. J., Shibata, K., Usoskin, I. G.",
+      "year": 2022,
+      "journal": "Living Reviews in Solar Physics",
+      "keyFinding": "Table 5 (fast-transit events, reproduced from Gopalswamy et al. 2005) lists a flare-to-sudden-commencement transit of 14.6 h and an inferred CME speed of 2,847 km/s for this event."
     }
   ],
-  "summary": "Falling between the Apollo 16 and 17 missions in a stroke of luck, the August 1972 solar storm produced the fastest CME transit of the 20th century (~14.6 hours) and an SEP event that would have been lethal to astronauts in transit to the Moon, while also detonating thousands of US Navy sea mines in Vietnamese waters.",
-  "description": "The August 1972 event complex began with a series of large solar flares starting August 2, culminating in an extreme X-class event on August 4. The associated CME had the fastest transit time of the 20th century – arriving at Earth just ~14.6 hours after the flare, implying a CME speed of approximately 2850 km/s. The proton flux at energies >10 MeV reached an estimated ~9×10⁴ particle flux units (pfu), with some reconstructions exceeding 10⁵ pfu – sufficient to deliver a lethal or severely incapacitating radiation dose (~4+ Sv) to astronauts in the lunar transit trajectory within hours. NASA's post-event analysis determined that crew survival would have been in serious jeopardy. Separately, the fluctuating magnetic field in the Gulf of Tonkin triggered the magnetic-influence fuzes of approximately 4,000 US sea mines, detonating them prematurely. The geomagnetic storm itself (Dst −125 nT) was moderate compared to the particle event severity, highlighting that Dst alone is not a reliable proxy for radiation storm intensity.",
+  "summary": "The August 1972 solar storm, which fell between the Apollo 16 and 17 missions, produced the fastest recorded CME transit (~14.6 hours), an SEP event that would have been a serious radiation hazard to astronauts on the Moon, and the detonation of dozens of US Navy sea mines off North Vietnam.",
+  "description": "The August 1972 event complex began with a series of large solar flares starting August 2, culminating in an extreme X-class event on August 4. The associated CME had the fastest recorded transit time, arriving at Earth ~14.6 hours after the flare (an average speed of approximately 2850 km/s). The proton flux at energies >10 MeV exceeded ~7×10⁴ particle flux units (pfu) (Knipp et al. 2018). NCRP Report No. 98 estimated that a crew on the lunar surface would have received a skin dose of about 6 Sv and a dose of about 1.3 Sv to the blood-forming organs. Separately, dozens of US Navy Destructor sea mines south of Hai Phong detonated almost simultaneously on 4 August; the US Navy attributed this to the storm's magnetic perturbations. The geomagnetic storm itself (Dst −125 nT) was moderate compared to the particle event severity.",
   "estimatedFields": [
     "flareClass",
     "protonFluxPeak",

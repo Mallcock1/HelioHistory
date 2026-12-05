@@ -19,7 +19,7 @@
     },
     {
       "type": "solar_flare",
-      "details": "Associated X-class flare activity."
+      "details": "Associated solar flare activity."
     }
   ],
   "noaaGScale": 4,
@@ -27,7 +27,7 @@
   "noaaRScale": null,
   "peakDst": -228,
   "peakKp": 8,
-  "peakAp": null,
+  "peakAp": 207,
   "peakAE": null,
   "flareClass": null,
   "cmeSpeedKmS": null,
@@ -71,6 +71,6 @@
       "keyFinding": "Measured cosmic-ray cutoff-rigidity changes during the 23–24 March 1969 magnetic storm, documenting its magnetospheric intensity."
     }
   ],
-  "summary": "The March 23-24, 1969 geomagnetic storm (Dst ~ −228 nT) was a notable event during the declining phase of Solar Cycle 20, causing HF radio blackouts and aurora at mid-latitudes, studied with early satellite-era instrumentation.",
-  "description": "On March 23–24, 1969, during the declining phase of Solar Cycle 20, a major geomagnetic storm drove the Dst index to approximately −228 nT (WDC Kyoto final). The event occurred during the early satellite era when in-situ solar wind measurements were becoming available, providing a more complete picture of storm drivers than had been possible for earlier events. The storm caused significant HF radio disruptions, particularly on polar routes, and aurora was visible at mid-latitudes across North America and Europe. GIC effects were detected in power transmission infrastructure, though grid failures were not as severe as those that would occur in later, more infrastructure-dependent decades."
+  "summary": "The geomagnetic storm of March 23–24, 1969 (Dst ~ −228 nT), in the declining phase of Solar Cycle 20, caused HF radio blackouts and mid-latitude aurora, and was studied with early satellite-era instrumentation.",
+  "description": "A major geomagnetic storm on March 23–24, 1969, in the declining phase of Solar Cycle 20, took the Dst index to approximately −228 nT (WDC Kyoto final). The event occurred during the early satellite era when in-situ solar wind measurements were becoming available, providing a more complete picture of storm drivers than had been possible for earlier events. The storm caused significant HF radio disruptions, particularly on polar routes, and aurora was visible at mid-latitudes across North America and Europe. GIC effects were detected in power transmission infrastructure."
 }

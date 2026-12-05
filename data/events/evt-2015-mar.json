@@ -16,29 +16,30 @@
     {
       "type": "geomag_storm",
       "subtype": "G4",
-      "details": "Strongest geomagnetic storm of Solar Cycle 24 (prior to May 2024); Dst ~ −223 nT."
+      "details": "Strongest geomagnetic storm of Solar Cycle 24; Dst −234 nT (WDC Kyoto final)."
     },
     {
       "type": "cme",
-      "details": "CME arrived March 17 from filament eruption and C-class flare activity; not an obvious candidate for a strong storm, highlighting forecasting challenges."
+      "details": "CME arrived March 17 from filament eruption and C-class flare activity; not an obvious candidate for a strong storm."
     }
   ],
   "noaaGScale": 4,
   "noaaSScale": null,
   "noaaRScale": null,
-  "peakDst": -223,
-  "peakKp": 8,
-  "peakAp": 108,
+  "peakDst": -234,
+  "peakKp": 7.67,
+  "peakAp": 179,
   "peakAE": 2800,
   "flareClass": "C9.1",
-  "cmeSpeedKmS": 700,
+  "cmeSpeedKmS": 719,
+  "transitHours": 51.5,
   "solarWindSpeedPeak": 650,
   "bzMin": -22,
   "protonFluxPeak": null,
   "solarCycleNumber": 24,
   "cyclePhase": "descending",
   "sourceActiveRegion": "AR 12297",
-  "sunspotNumberDaily": 62,
+  "sunspotNumberDaily": 38,
   "impacts": [
     {
       "sector": "aurora",
@@ -72,6 +73,6 @@
       "keyFinding": "Highlighted that the largest storm of Solar Cycle 24 came without a major flare, from a CME associated with a C-class flare and filament eruption – a forecasting challenge."
     }
   ],
-  "summary": "The 2015 St Patrick's Day storm (Dst ~ −223 nT) was the strongest geomagnetic storm of Solar Cycle 24 until May 2024, notable for being driven by relatively modest solar activity (C-class flare) that was underestimated by forecasters – highlighting persistent challenges in space weather prediction.",
-  "description": "On March 17, 2015, a geomagnetic storm reached G4 (severe) level with Dst ~ −223 nT – the strongest storm of Solar Cycle 24 until the Gannon superstorm of May 2024. The storm was driven by a CME associated with a filament eruption and a modest C9.1 flare from AR 12297, which had not been expected to produce such intense geoeffective conditions. The southward Bz component reached −22 nT and was sustained for an extended period. The timing on St Patrick's Day led to widespread public engagement with aurora photographs shared on social media across the UK, northern Europe, and the northern United States. The event became a key case study in the challenges of space weather forecasting, as the modest solar source belied the eventual geomagnetic impact."
+  "summary": "The 2015 St Patrick's Day storm (Dst −234 nT) was the strongest geomagnetic storm of Solar Cycle 24, unsurpassed until May 2024. It was driven by relatively modest solar activity (a C-class flare), and its strength was underestimated by forecasters.",
+  "description": "On March 17, 2015, a geomagnetic storm reached G4 (severe) level with Dst −234 nT, the strongest storm of Solar Cycle 24; no stronger storm occurred until the Gannon superstorm of May 2024. The storm was driven by a CME associated with a filament eruption and a modest C9.1 flare from AR 12297, which had not been expected to produce such intense geoeffective conditions. The southward Bz component reached −22 nT and was sustained for an extended period. The timing on St Patrick's Day led to widespread public engagement with aurora photographs shared on social media across the UK, northern Europe, and the northern United States."
 }

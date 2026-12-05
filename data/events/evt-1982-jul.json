@@ -8,13 +8,13 @@
     "1982 July Storm"
   ],
   "startDate": "1982-07-13",
-  "peakDate": "1982-07-13",
+  "peakDate": "1982-07-14",
   "endDate": "1982-07-15",
   "durationHours": 48,
   "phenomena": [
     {
       "type": "geomag_storm",
-      "subtype": "G4",
+      "subtype": "G5",
       "details": "Intense geomagnetic storm with Dst ~ −325 nT during the descending phase of Solar Cycle 21."
     },
     {
@@ -27,12 +27,12 @@
       "details": "Fast CME directed at Earth."
     }
   ],
-  "noaaGScale": 4,
+  "noaaGScale": 5,
   "noaaSScale": null,
   "noaaRScale": null,
   "peakDst": -325,
-  "peakKp": 8,
-  "peakAp": 207,
+  "peakKp": 9,
+  "peakAp": 400,
   "peakAE": null,
   "flareClass": null,
   "cmeSpeedKmS": null,
@@ -84,6 +84,6 @@
       "keyFinding": "Analysed the July 1982 storm's geomagnetically induced currents and their effects on Swedish power and railway systems."
     }
   ],
-  "summary": "The July 1982 geomagnetic storm (Dst ~ −325 nT) was one of the strongest events of Solar Cycle 21, causing severe HF radio blackouts, satellite anomalies, and GIC effects in power grids.",
-  "description": "On July 13, 1982, during the descending phase of Solar Cycle 21, a fast CME driven by an X-class solar flare produced an intense geomagnetic storm with Dst reaching approximately −325 nT. The storm caused severe disruptions to HF radio communications, particularly on high-latitude routes, and multiple satellites experienced anomalies from the enhanced radiation belt environment. GIC effects were detected in North American power grids, with transformer heating reported at several locations. The event was well-documented by the expanding network of space weather monitoring systems and contributed to growing awareness of infrastructure vulnerability to space weather."
+  "summary": "The geomagnetic storm of July 13–14, 1982 (Dst ~ −325 nT) caused severe HF radio blackouts, satellite anomalies, and GIC effects in power grids.",
+  "description": "In the descending phase of Solar Cycle 21, a fast CME associated with an X-class solar flare produced an intense geomagnetic storm that began on July 13, 1982; Dst reached approximately −325 nT early on July 14 (WDC Kyoto). The storm caused severe disruptions to HF radio communications, particularly on high-latitude routes, and multiple satellites experienced anomalies from the enhanced radiation belt environment. GIC effects were detected in North American power grids, with transformer heating reported at several locations."
 }

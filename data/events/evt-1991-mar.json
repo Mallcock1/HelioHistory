@@ -14,8 +14,8 @@
   "phenomena": [
     {
       "type": "geomag_storm",
-      "subtype": "G5",
-      "details": "Extreme storm with Dst ~ −298 nT and sudden storm commencement impulse of ~134 nT – one of the largest SSC amplitudes ever recorded."
+      "subtype": "G4",
+      "details": "Extreme storm with Dst ~ −298 nT and sudden storm commencement impulse of ~134 nT, one of the largest SSC amplitudes ever recorded."
     },
     {
       "type": "solar_flare",
@@ -24,29 +24,30 @@
     },
     {
       "type": "cme",
-      "details": "Very fast CME; transit time approximately 40 hours."
+      "details": "Very fast CME; the shock arrived (sudden commencement at 03:41 UT on March 24) about 29 hours after the flare."
     },
     {
       "type": "sep",
       "details": "Major SEP event associated with the flare and CME."
     }
   ],
-  "noaaGScale": 5,
+  "noaaGScale": 4,
   "noaaSScale": 4,
   "noaaRScale": 3,
   "peakDst": -298,
-  "peakKp": 9,
-  "peakAp": 246,
+  "peakKp": 8.67,
+  "peakAp": 300,
   "peakAE": 3000,
   "flareClass": "X9.4",
-  "cmeSpeedKmS": 1800,
+  "cmeSpeedKmS": null,
+  "transitHours": 29.0,
   "solarWindSpeedPeak": 900,
   "bzMin": -35,
   "protonFluxPeak": 43000,
   "solarCycleNumber": 22,
   "cyclePhase": "maximum",
   "sourceActiveRegion": "AR 6555",
-  "sunspotNumberDaily": 210,
+  "sunspotNumberDaily": 214,
   "impacts": [
     {
       "sector": "satellite",
@@ -57,13 +58,13 @@
     {
       "sector": "power",
       "location": "North America",
-      "description": "GIC effects detected in power grids; the event contributed to heightened awareness following the 1989 Quebec blackout just two years earlier.",
+      "description": "GIC effects detected in power grids.",
       "severity": "moderate"
     },
     {
       "sector": "aurora",
       "location": "Global",
-      "description": "Vivid aurora visible at low latitudes across both hemispheres.",
+      "description": "Aurora visible at low latitudes across both hemispheres.",
       "severity": "extreme"
     },
     {
@@ -84,8 +85,16 @@
       "year": 1992,
       "journal": "Geophysical Research Letters",
       "keyFinding": "CRRES observations of the sudden injection of tens-of-MeV electrons and protons to L < 3 during the 24 March 1991 storm sudden commencement, forming a new radiation belt."
+    },
+    {
+      "doi": "10.1063/1.51547",
+      "title": "Overview of the solar and interplanetary phenomena leading to the major geomagnetic disturbance on 24 March 1991",
+      "authors": "Shea, M. A., Smart, D. F.",
+      "year": 1996,
+      "journal": "AIP Conference Proceedings",
+      "keyFinding": "Overview of the 22 March 1991 X9.4 flare (soft X-ray onset 22:42 UT) and the interplanetary shock whose arrival produced the first magnetospheric impulse at 03:42 UT on 24 March."
     }
   ],
   "summary": "The March 1991 storm, driven by an X9.4 flare and fast CME, produced one of the largest sudden storm commencements ever recorded (~134 nT), forming a new radiation belt at ~2.5 Earth radii and causing widespread satellite anomalies and aurora at low latitudes.",
-  "description": "On March 22, 1991, an X9.4 flare from active region AR 6555 launched a very fast CME that arrived at Earth approximately 40 hours later, driving an extreme geomagnetic storm with Dst ~ −298 nT. The sudden storm commencement was extraordinary – the magnetic impulse of ~134 nT was one of the largest ever recorded. This impulsive compression of the magnetosphere created a new trapped radiation belt at approximately 2.5 Earth radii, an event that was definitively observed by the CRRES (Combined Release and Radiation Effects Satellite) spacecraft. The new belt persisted for years and caused ongoing elevated radiation exposure for satellites in medium-Earth orbit. Coming just two years after the 1989 Quebec blackout, the March 1991 event reinforced concerns about infrastructure vulnerability to extreme space weather."
+  "description": "On March 22, 1991, an X9.4 flare from active region AR 6555 launched a very fast CME that arrived at Earth about 29 hours later (sudden commencement at 03:41 UT on March 24), driving a severe geomagnetic storm with Dst ~ −298 nT. The sudden storm commencement impulse of ~134 nT was one of the largest ever recorded. This impulsive compression of the magnetosphere created a new trapped radiation belt at approximately 2.5 Earth radii, an event observed in situ by the CRRES (Combined Release and Radiation Effects Satellite) spacecraft. The new belt persisted for years and caused ongoing elevated radiation exposure for satellites in medium-Earth orbit."
 }

@@ -16,7 +16,7 @@
     {
       "type": "gle",
       "subtype": "GLE #62",
-      "details": "Ground-level enhancement #61; significant neutron monitor count rate increases observed globally."
+      "details": "Ground-level enhancement #62; significant neutron monitor count rate increases observed globally."
     },
     {
       "type": "solar_flare",
@@ -25,8 +25,8 @@
     },
     {
       "type": "sep",
-      "subtype": "S3",
-      "details": "Major SEP event with elevated proton flux at >10 MeV."
+      "subtype": "S4",
+      "details": "Major SEP event; >10 MeV proton flux peaked at 31,700 pfu on November 6 (NOAA SWPC)."
     },
     {
       "type": "geomag_storm",
@@ -38,18 +38,19 @@
   "noaaSScale": 4,
   "noaaRScale": 3,
   "peakDst": -292,
-  "peakKp": 8,
-  "peakAp": 170,
+  "peakKp": 8.67,
+  "peakAp": 300,
   "peakAE": null,
   "flareClass": "X1.0",
-  "cmeSpeedKmS": 1800,
+  "cmeSpeedKmS": 1810,
+  "transitHours": 33.8,
   "solarWindSpeedPeak": 750,
   "bzMin": -28,
   "protonFluxPeak": 31700,
   "solarCycleNumber": 23,
   "cyclePhase": "maximum",
   "sourceActiveRegion": "AR 9684",
-  "sunspotNumberDaily": 140,
+  "sunspotNumberDaily": 184,
   "impacts": [
     {
       "sector": "aviation",
@@ -92,5 +93,5 @@
     }
   ],
   "summary": "GLE #62 on November 4, 2001 was a significant ground-level enhancement and solar energetic particle event from an X1.0 flare, followed by a strong geomagnetic storm (Dst ~ −292 nT), causing aviation radiation concerns and severe radio blackouts.",
-  "description": "On November 4, 2001, an X1.0 flare from AR 9684 produced GLE #62, a significant ground-level enhancement detected by neutron monitors worldwide. The event was accompanied by a fast CME (~1800 km/s) and a major SEP event with >10 MeV proton flux reaching ~31,700 pfu. The SEP event elevated radiation dose rates at aviation altitudes, particularly on polar routes, leading some airlines to reroute transpolar flights. Severe HF radio blackouts affected global communications. The CME subsequently drove a strong geomagnetic storm reaching Dst ~ −292 nT on November 6. This event demonstrated the compound hazard posed by solar eruptions: simultaneous radiation, communication, and geomagnetic impacts requiring a multi-faceted space weather response."
+  "description": "On November 4, 2001, an X1.0 flare from AR 9684 produced GLE #62, a significant ground-level enhancement detected by neutron monitors worldwide. The event was accompanied by a fast CME (~1800 km/s) and a major SEP event with >10 MeV proton flux reaching ~31,700 pfu. The SEP event elevated radiation dose rates at aviation altitudes, particularly on polar routes, leading some airlines to reroute transpolar flights. Severe HF radio blackouts affected global communications. The CME subsequently drove a strong geomagnetic storm reaching Dst ~ −292 nT on November 6."
 }

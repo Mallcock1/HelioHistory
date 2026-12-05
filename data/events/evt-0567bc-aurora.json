@@ -37,7 +37,7 @@
     {
       "sector": "cultural",
       "location": "Babylon",
-      "description": "The earliest datable aurora observation. A Babylonian Astronomical Diary records a 'red glow' on the night of 12/13 March 567 BC, in regnal year 37 of Nebuchadnezzar II. Babylon lay at roughly 41 degrees geomagnetic latitude at the time (versus about 28 degrees today), making a low-latitude aurora plausible there during a moderate-to-strong storm.",
+      "description": "Widely cited as the earliest datable aurora observation. A Babylonian Astronomical Diary records a 'red glow' on the night of 12/13 March 567 BC, in regnal year 37 of Nebuchadnezzar II. Babylon lay at roughly 41 degrees geomagnetic latitude at the time (versus about 28 degrees today), making a low-latitude aurora plausible there during a moderate-to-strong storm.",
       "severity": "minor"
     }
   ],
@@ -62,6 +62,6 @@
       "keyFinding": "Re-examined Babylonian cuneiform 'red glow' records as candidate low-latitude aurorae, accounting for the higher geomagnetic latitude of Babylon in antiquity."
     }
   ],
-  "summary": "A 'red glow' recorded in a Babylonian cuneiform Astronomical Diary on the night of 12/13 March 567 BC is the earliest datable aurora observation, made possible by Babylon's much higher geomagnetic latitude at the time.",
-  "description": "Among the astronomical diaries of Babylon, one tablet records a 'red glow' in the night sky on 12/13 March 567 BC, during the 37th regnal year of Nebuchadnezzar II. Stephenson, Willis and Hallinan (2004) identified it as the earliest datable observation of the aurora borealis, a status it still holds. The interpretation is supported by the fact that Babylon sat near 41 degrees geomagnetic latitude in the sixth century BC (compared with about 28 degrees today, owing to drift of the geomagnetic pole), so a moderately strong geomagnetic storm could push the auroral oval to within sight of Mesopotamian observers. As with all single 'red glow' records, an ordinary atmospheric or meteorological cause cannot be entirely ruled out, so the aurora interpretation, while well supported, is not certain."
+  "summary": "A 'red glow' recorded in a Babylonian cuneiform Astronomical Diary on the night of 12/13 March 567 BC is widely cited as the earliest datable aurora observation; Babylon then lay at a much higher geomagnetic latitude than today.",
+  "description": "Among the astronomical diaries of Babylon, one tablet records a 'red glow' in the night sky on 12/13 March 567 BC, during the 37th regnal year of Nebuchadnezzar II. Stephenson, Willis and Hallinan (2004) identified it as the earliest datable observation of the aurora borealis. The interpretation is supported by the fact that Babylon sat near 41 degrees geomagnetic latitude in the sixth century BC (compared with about 28 degrees today, owing to drift of the geomagnetic pole), so a moderately strong geomagnetic storm could push the auroral oval to within sight of Mesopotamian observers. As with all single 'red glow' records, an ordinary atmospheric or meteorological cause cannot be entirely ruled out, so the aurora interpretation, while well supported, is not certain."
 }

@@ -3,8 +3,8 @@
 This directory is the **canonical source of truth** for the HelioHistory space
 weather catalogue. Each event is one JSON file: `events/<id>.json`.
 
-Everything the app and the public downloads show is compiled from these files —
-they are not edited by hand:
+Everything the app and the public downloads show is compiled from these files.
+The compiled files are not edited by hand:
 
 | Artifact | How it's produced | Purpose |
 | --- | --- | --- |
@@ -45,18 +45,20 @@ See the schema for the authoritative contract. Key fields and units:
 | `durationHours` | number | Event duration in hours |
 | `phenomena[]` | object[] | One of: geomag_storm, solar_flare, cme, sep, gle, radio_blackout, forbush_decrease |
 | `noaaGScale` / `noaaSScale` / `noaaRScale` | 1–5 or null | NOAA storm / radiation / radio-blackout scales |
-| `peakDst` | number / null | Most negative Dst, nT |
-| `peakKp` | 0–9 / null | Peak planetary Kp |
-| `peakAp`, `peakAE` | number / null | Geomagnetic indices |
+| `peakDst` | number / null | Most negative hourly Dst, nT. WDC Kyoto final values where published; provisional or real-time otherwise |
+| `peakKp` | 0–9 / null | Largest 3-hourly Kp during the event (GFZ, from 1932), in thirds: 8.33 = 8+, 8.67 = 9−, 9 = 9o. The site shows the standard notation. `noaaGScale` follows NOAA: G5 needs Kp 9o; 9− is G4 |
+| `peakAp` | number / null | Largest 3-hourly ap during the event (GFZ, from 1932). The ap scale tops out at 400 |
+| `peakAE` | number / null | Peak AE index, nT |
 | `flareClass` | string / null | GOES X-ray class, e.g. `X45`, `M9.3`, `>X10`, `X` |
-| `cmeSpeedKmS` | number / null | CME speed, km/s |
+| `cmeSpeedKmS` | number / null | Near-Sun CME launch speed, km/s. From 1996, the SOHO/LASCO CDAW catalogue linear speed; before that, published estimates (listed in `estimatedFields`). Not the in-situ speed at Earth, which is `solarWindSpeedPeak` |
+| `transitHours` | number / null | Optional. Sun-to-Earth CME transit time, hours, from flare/CME onset to the shock or storm sudden commencement at Earth |
 | `solarWindSpeedPeak` | number / null | Peak solar wind speed, km/s |
 | `bzMin` | number / null | Minimum (southward) IMF Bz, nT |
 | `protonFluxPeak` | number / null | Peak >10 MeV proton flux, pfu |
 | `solarCycleNumber` | number / null | Modern numbering; null/negative = unknown |
 | `cyclePhase` | enum | ascending, maximum, descending, minimum, or unknown (use `unknown` when no published estimate exists) |
 | `estimatedFields` | string[] | Optional. Names of fields whose values are published reconstructions/estimates rather than measurements (e.g. `peakDst` before 1957, `flareClass` before GOES). The app renders them with a ≈ marker. |
-| `sourceActiveRegion` | string / null | NOAA/Nable AR designation |
+| `sourceActiveRegion` | string / null | NOAA active region (AR) designation, or a descriptive name for pre-numbering events |
 | `sunspotNumberDaily` | number / null | Daily sunspot number |
 | `impacts[]` | object[] | Sector, severity, description, optional cost |
 | `auroraLowestLatitude` | number / null | Lowest geomagnetic latitude aurora was seen, ° |
@@ -79,6 +81,6 @@ The timeline's solar-activity curve is compiled from these files by the
 
 Precedence on the timeline is observed over reconstructed: SILSO from 1610
 onward, the ¹⁴C reconstruction only before that. The ¹⁴C series is a
-physics-based reconstruction from tree-ring radiocarbon, not a count — it is
+physics-based reconstruction from tree-ring radiocarbon, not a count. It is
 drawn dashed with its uncertainty band and can be negative in the raw file
 (activity below the sunspot-formation threshold), which the app clamps to zero.

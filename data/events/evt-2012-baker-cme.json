@@ -16,11 +16,11 @@
     {
       "type": "solar_flare",
       "subtype": "X2.5",
-      "details": "The July 23 eruption from AR 11520 – by then on the Sun's far side – had an estimated soft X-ray class of ~X2.5 (Gopalswamy et al. 2016); the same region produced an X1.4 flare on July 12 while still Earth-facing."
+      "details": "The July 23 eruption from AR 11520 (by then on the Sun's far side) had an estimated soft X-ray class of ~X2.5 (Gopalswamy et al. 2016); the same region produced an X1.4 flare on July 12 while still Earth-facing."
     },
     {
       "type": "cme",
-      "details": "Extreme CME ~2500 km/s; passed through the point of Earth's orbit ~1 week after Earth had moved on. Detected by STEREO-A spacecraft.",
+      "details": "Extreme CME ~2000 km/s; passed through the point of Earth's orbit ~1 week after Earth had moved on. Detected by STEREO-A spacecraft.",
       "peakTime": "2012-07-23T02:00:00Z"
     },
     {
@@ -36,7 +36,7 @@
   "peakAp": null,
   "peakAE": null,
   "flareClass": "X2.5",
-  "cmeSpeedKmS": 2500,
+  "cmeSpeedKmS": 2003,
   "solarWindSpeedPeak": 2246,
   "bzMin": -60,
   "protonFluxPeak": null,
@@ -48,14 +48,13 @@
     {
       "sector": "power",
       "location": "Global (hypothetical)",
-      "description": "Modelling studies estimate that if the CME had struck Earth, it would have driven a geomagnetic storm comparable to or exceeding the Carrington Event, with peak Dst estimated at −1182 nT. Direct economic losses could have exceeded $2.6 trillion in the US alone with 1–2 year recovery time.",
-      "severity": "extreme",
-      "economicCostUsd": 2600000000000
+      "description": "Baker et al. (2013) estimated that, had the CME struck Earth, it would have driven a storm comparable to the largest of the twentieth century (Dst ≈ −500 nT), and Dst as low as −1182 nT under the most extreme modelled assumptions, exceeding estimates for the Carrington Event. Scenario studies of a Carrington-class storm (not modelled on this CME) put US economic costs at $1–2 trillion in the first year with 4–10 years to recover (National Research Council 2008), and at $0.6–2.6 trillion with power outages of up to 1–2 years (Lloyd's and AER 2013).",
+      "severity": "extreme"
     },
     {
       "sector": "satellite",
       "location": "STEREO-A spacecraft",
-      "description": "STEREO-A, which was at the point of Earth's orbit leading Earth by ~120°, directly measured the CME's magnetic field: Bz reached −60 nT sustained for several hours – a configuration that would have been catastrophic for Earth's magnetosphere.",
+      "description": "STEREO-A, which was at the point of Earth's orbit leading Earth by ~120°, directly measured the CME's magnetic field: Bz reached −60 nT sustained for several hours.",
       "severity": "moderate"
     }
   ],
@@ -77,7 +76,7 @@
       "authors": "Baker, D. N., Li, X., Pulkkinen, A., et al.",
       "year": 2013,
       "journal": "Space Weather",
-      "keyFinding": "Characterised the July 23, 2012 CME as a Carrington-class event based on STEREO-A in-situ measurements; estimated that if Earth-directed, it would have driven Dst ~ −1182 nT."
+      "keyFinding": "Characterised the July 23, 2012 CME as a Carrington-class event based on STEREO-A in-situ measurements; estimated that if Earth-directed, it could have driven Dst as low as −1182 nT under the most extreme modelled assumptions."
     },
     {
       "doi": "10.1038/ncomms4481",
@@ -88,6 +87,6 @@
       "keyFinding": "Reconstructed the full solar-to-Earth propagation characteristics of the July 23 CME, finding it was preceded by a 'clearing' CME on July 19 that reduced the ambient solar wind density and allowed the July 23 CME to maintain its extreme speed."
     }
   ],
-  "summary": "The July 23, 2012 CME – travelling at ~2500 km/s with an in-situ Bz of −60 nT at STEREO-A – was a Carrington-class solar superstorm that narrowly missed Earth by approximately one week, with modelling estimates suggesting it would have caused over $2.6 trillion in damage to global infrastructure.",
-  "description": "On July 23, 2012, active region AR 11520 – which was facing Earth just one week earlier – erupted with an extreme coronal mass ejection travelling at approximately 2500 km/s. Because Earth had moved on in its orbit, the CME passed through the point where Earth had been without striking our planet. STEREO-A, a NASA spacecraft positioned approximately 120° ahead of Earth in its orbit, was struck directly and measured the event in unprecedented detail. The in-situ solar wind data revealed a peak magnetic field southward component (Bz) of −60 nT sustained for hours – a configuration that, if directed at Earth, would have driven a storm rivaling or exceeding the 1859 Carrington Event. Baker et al. (2013) estimated the resulting Dst would have been approximately −1182 nT, and insurance and economic modelling placed potential losses at $1–2.6 trillion in the United States alone. The event is now a central reference point in government and industry space weather preparedness planning."
+  "summary": "The July 23, 2012 CME, travelling at ~2000 km/s with an in-situ Bz of −60 nT at STEREO-A, was a Carrington-class eruption that missed Earth by approximately one week of orbital motion. Scenario studies of a Carrington-class storm put potential US costs at up to $2.6 trillion.",
+  "description": "On July 23, 2012, active region AR 11520, which had been facing Earth one week earlier, launched a coronal mass ejection travelling at approximately 2000 km/s. Because Earth had moved on in its orbit, the CME passed through the point where Earth had been without striking our planet. STEREO-A, a NASA spacecraft positioned approximately 120° ahead of Earth in its orbit, was struck directly and measured the event in situ. The in-situ solar wind data revealed a peak magnetic field southward component (Bz) of −60 nT sustained for hours. Baker et al. (2013) estimated that an Earth-directed hit would have produced a storm comparable to the largest of the twentieth century, with Dst as low as −1182 nT under the most extreme modelled assumptions, exceeding estimates for the 1859 Carrington Event. Scenario studies of a Carrington-class storm, not of this CME specifically, have estimated US costs of $1–2 trillion in the first year with 4–10 years to recover (National Research Council 2008) and $0.6–2.6 trillion with outages of up to 1–2 years (Lloyd's and AER 2013)."
 }

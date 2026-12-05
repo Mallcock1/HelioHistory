@@ -16,7 +16,7 @@
       "type": "geomag_storm",
       "subtype": "G5",
       "details": "Dst −339 nT, Kp 9; one of the most intense storms during Solar Cycle 19 (the historically most active cycle).",
-      "peakTime": "1960-11-13T18:00:00Z"
+      "peakTime": "1960-11-13T10:00:00Z"
     },
     {
       "type": "solar_flare",
@@ -26,7 +26,7 @@
     {
       "type": "sep",
       "subtype": "S4",
-      "details": "Major SEP event with high proton flux; GLE #8 and #9 on November 12 and 15, 1960."
+      "details": "Major SEP events with high proton flux; GLE #10, #11 and #12 on November 12, 15 and 20, 1960."
     },
     {
       "type": "radio_blackout",
@@ -38,17 +38,18 @@
   "noaaRScale": null,
   "peakDst": -339,
   "peakKp": 9,
-  "peakAp": 300,
+  "peakAp": 400,
   "peakAE": null,
   "flareClass": null,
-  "cmeSpeedKmS": null,
+  "cmeSpeedKmS": 2002,
+  "transitHours": 21.2,
   "solarWindSpeedPeak": null,
   "bzMin": null,
   "protonFluxPeak": null,
   "solarCycleNumber": 19,
   "cyclePhase": "descending",
   "sourceActiveRegion": null,
-  "sunspotNumberDaily": 211,
+  "sunspotNumberDaily": 173,
   "impacts": [
     {
       "sector": "communications",
@@ -60,7 +61,7 @@
     {
       "sector": "aurora",
       "location": "United States, Europe",
-      "description": "Aurora widely visible across the continental United States and Europe; observers as far south as New Mexico and Arizona reported vivid displays.",
+      "description": "Aurora widely visible across the continental United States and Europe; observers as far south as New Mexico and Arizona reported displays.",
       "severity": "severe"
     },
     {
@@ -82,11 +83,20 @@
       "year": 1990,
       "journal": "Solar Physics",
       "keyFinding": "Catalogue of major solar proton events, including the November 1960 sequence, with estimated fluxes and associated flares."
+    },
+    {
+      "doi": "10.1007/s41116-022-00033-8",
+      "title": "Extreme solar events",
+      "authors": "Cliver, E. W., Schrijver, C. J., Shibata, K., Usoskin, I. G.",
+      "year": 2022,
+      "journal": "Living Reviews in Solar Physics",
+      "keyFinding": "Table 5 (fast-transit events, reproduced from Gopalswamy et al. 2005) lists a flare-to-sudden-commencement transit of 21.2 h and an inferred CME speed of 2,002 km/s for this event."
     }
   ],
-  "summary": "The November 1960 geomagnetic storm (Dst −339 nT, Kp 9) was one of the largest events of Solar Cycle 19 – the most active sunspot cycle in recorded history – causing widespread radio blackouts, communication disruptions, and aurora visible across the continental United States.",
-  "description": "Solar Cycle 19 (peaked 1958) was the strongest cycle in the modern record with a smoothed sunspot maximum of 285.0 (SILSO version 2.0). While the all-time peak had passed, the Sun remained highly active into late 1960. The November 1960 storm complex began with multiple large flares (pre-dating GOES X-ray classification) producing severe radio blackouts, followed by fast CMEs that drove a peak Dst of −339 nT and Kp 9 on November 13. Major solar energetic particle events (GLE #10, #11 and #12 on November 12, 15 and 20) added an S4-class radiation storm. Telegraph and telephone communications in Canada and northern Europe were disrupted for days by GICs, while aurora reached latitudes of ~30°N in the United States. The event demonstrated the compounding hazard of multiple phenomena (flares, CMEs, SEPs) occurring in rapid succession during the declining phase of a strong solar cycle.",
+  "summary": "The November 1960 geomagnetic storm (Dst −339 nT, Kp 9) was one of the largest events of Solar Cycle 19, the most active sunspot cycle in recorded history, causing widespread radio blackouts, communication disruptions, and aurora visible across the continental United States.",
+  "description": "Solar Cycle 19 (peaked 1958) was the strongest cycle in the modern record with a smoothed sunspot maximum of 285.0 (SILSO version 2.0). While the all-time peak had passed, the Sun remained highly active into late 1960. The November 1960 storm complex began with multiple large flares (pre-dating GOES X-ray classification) producing severe radio blackouts, followed by fast CMEs that drove a peak Dst of −339 nT (09–10 UT) and Kp 9 on November 13. Major solar energetic particle events (GLE #10, #11 and #12 on November 12, 15 and 20) added an S4-class radiation storm. Telegraph and telephone communications in Canada and northern Europe were disrupted for days by GICs, while aurora was reported across much of the continental United States.",
   "estimatedFields": [
-    "noaaSScale"
+    "noaaSScale",
+    "cmeSpeedKmS"
   ]
 }

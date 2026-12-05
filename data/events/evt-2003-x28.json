@@ -30,27 +30,27 @@
       "details": "Associated CME directed partly away from Earth (west-limb event), reducing geoeffectiveness of this particular flare."
     }
   ],
-  "noaaGScale": 1,
-  "noaaSScale": null,
+  "noaaGScale": 3,
+  "noaaSScale": 2,
   "noaaRScale": 5,
   "peakDst": -69,
-  "peakKp": 5,
-  "peakAp": 46,
+  "peakKp": 7,
+  "peakAp": 132,
   "peakAE": null,
   "flareClass": "X28",
   "cmeSpeedKmS": 2657,
   "solarWindSpeedPeak": null,
   "bzMin": null,
-  "protonFluxPeak": 1570,
+  "protonFluxPeak": 353,
   "solarCycleNumber": 23,
   "cyclePhase": "descending",
   "sourceActiveRegion": "AR 10486",
-  "sunspotNumberDaily": 234,
+  "sunspotNumberDaily": 64,
   "impacts": [
     {
       "sector": "communications",
       "location": "Global (sunlit hemisphere)",
-      "description": "Extreme R5 radio blackout – total HF blackout on the entire sunlit hemisphere for ~30+ minutes; the most severe radio blackout in the GOES record. Aviation and maritime HF communications completely disrupted.",
+      "description": "Extreme R5 radio blackout: total HF blackout on the entire sunlit hemisphere for ~30+ minutes; the most severe radio blackout in the GOES record. Aviation and maritime HF communications completely disrupted.",
       "severity": "extreme",
       "durationHours": 1
     },
@@ -82,6 +82,6 @@
       "keyFinding": "Inferred the flare's X-ray magnitude (roughly X34–X48) from ionospheric attenuation of the galactic radio background."
     }
   ],
-  "summary": "The November 4, 2003 X28+ flare – with its GOES sensors saturated at X17.4 and true intensity reconstructed at X28–X45 – produced the most extreme radio blackout in the modern GOES record, blacking out HF communications across the entire sunlit hemisphere for over 30 minutes.",
-  "description": "As part of the Halloween Storms complex, active region AR 10486 – already responsible for multiple X-class events – produced its most powerful eruption on November 4, 2003, at 19:53 UT. The GOES soft X-ray sensors saturated at an equivalent of X17.4, but analysis using subionospheric VLF absorption (Thomson et al. 2004) and radio array ionospheric response measurements (Brodrick et al. 2005) reconstructed the true peak at approximately X28–X45, making it the largest solar flare in the modern satellite era. Because the source region was near the solar west limb, the associated CME was directed partly away from Earth, and the geomagnetic consequences were relatively limited (Dst ~−69 nT). However, the X-ray and EUV flux produced an R5 extreme radio blackout covering the entire sunlit hemisphere for over 30 minutes – the most severe in the GOES record. This event remains the upper benchmark for solar flare intensity in infrastructure risk assessments."
+  "summary": "The November 4, 2003 X28+ flare, which saturated the GOES sensors at X17.4 and has been reconstructed at X28–X45, produced the most extreme radio blackout in the modern GOES record, blacking out HF communications across the entire sunlit hemisphere for over 30 minutes.",
+  "description": "As part of the Halloween Storms complex, active region AR 10486, already responsible for multiple X-class events, produced its most powerful eruption on November 4, 2003, at 19:53 UT. The GOES soft X-ray sensors saturated at an equivalent of X17.4, but analysis using subionospheric VLF absorption (Thomson et al. 2004) and radio array ionospheric response measurements (Brodrick et al. 2005) reconstructed the true peak at approximately X28–X45, making it the largest solar flare in the modern satellite era. Because the source region was near the solar west limb, the associated CME was directed partly away from Earth, and the geomagnetic consequences were relatively limited (Dst ~−69 nT). However, the X-ray and EUV flux produced an R5 extreme radio blackout covering the entire sunlit hemisphere for over 30 minutes, the most severe in the GOES record."
 }

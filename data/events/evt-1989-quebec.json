@@ -20,45 +20,45 @@
     },
     {
       "type": "cme",
-      "details": "Fast CME ~1500 km/s; transit time ~3.5 days.",
+      "details": "Two CMEs, associated with the X4.5 flare on March 10 and an M7.3 flare on March 12; their shocks arrived after ~54.5 h and ~31.5 h (mean transit speeds ~760 and ~1,320 km/s; Boteler 2019).",
       "peakTime": "1989-03-13T00:00:00Z"
     },
     {
       "type": "geomag_storm",
       "subtype": "G5",
-      "details": "Dst −589 nT, Kp 9 (9−); one of the largest storms of the 20th century.",
+      "details": "Dst −589 nT, Kp 9o; one of the largest storms of the 20th century.",
       "peakTime": "1989-03-13T22:00:00Z"
     },
     {
       "type": "sep",
-      "subtype": "S4",
-      "details": "Major solar energetic particle event; proton flux >10 MeV exceeded 40,000 pfu."
+      "subtype": "S3",
+      "details": "Solar energetic particle event beginning March 8; >10 MeV proton flux peaked at 3,500 pfu on March 13 (NOAA SWPC)."
     }
   ],
   "noaaGScale": 5,
-  "noaaSScale": 4,
+  "noaaSScale": 3,
   "noaaRScale": 4,
   "peakDst": -589,
   "peakKp": 9,
-  "peakAp": 285,
+  "peakAp": 400,
   "peakAE": 3500,
   "flareClass": "X15",
-  "cmeSpeedKmS": 1500,
+  "cmeSpeedKmS": null,
+  "transitHours": 31.5,
   "solarWindSpeedPeak": 870,
   "bzMin": -52,
-  "protonFluxPeak": 40000,
+  "protonFluxPeak": 3500,
   "solarCycleNumber": 22,
   "cyclePhase": "maximum",
   "sourceActiveRegion": "AR 5395",
-  "sunspotNumberDaily": 257,
+  "sunspotNumberDaily": 210,
   "impacts": [
     {
       "sector": "power",
       "location": "Quebec, Canada",
-      "description": "The Hydro-Québec power grid collapsed within 92 seconds as GICs tripped relay protection systems in a cascading failure; 6 million people lost power for up to 9 hours. Estimated economic loss ~$2 billion CAD.",
+      "description": "The Hydro-Québec power grid collapsed within 92 seconds as GICs tripped relay protection systems in a cascading failure; 6 million people lost power for about 9 hours.",
       "severity": "extreme",
-      "durationHours": 9,
-      "economicCostUsd": 1400000000
+      "durationHours": 9
     },
     {
       "sector": "power",
@@ -110,6 +110,6 @@
       "keyFinding": "Modern reanalysis of the March 1989 storm: solar source, interplanetary drivers, the Dst −589 nT main phase, and the sequence of events in the Hydro-Québec collapse."
     }
   ],
-  "summary": "The March 13, 1989 geomagnetic storm (Dst −589 nT) drove geomagnetically induced currents that collapsed the Hydro-Québec power grid in 92 seconds, leaving 6 million people without electricity for up to 9 hours – the most significant space weather power grid failure in North American history.",
-  "description": "Active region AR 5395 produced an X15 flare on March 6, 1989 – one of the largest of the cycle – and remained intensely active for days. A fast CME (approximately 1500 km/s) from the region's continued eruptions, including an X4.5 flare on March 10, arrived at Earth on March 13 and drove one of the most intense geomagnetic storms of the 20th century (Dst −589 nT, Kp 9). The resulting GICs overwhelmed relay protection systems in the Hydro-Québec power grid; in just 92 seconds, the entire 735-kV transmission system tripped, leaving approximately 6 million Québec residents without electricity. Power was restored to most within 9 hours, but some regions waited days. The storm simultaneously damaged transformers at the Salem Nuclear Power Plant in New Jersey and caused at least 200 other power system problems across North America. NASA's TDRS-1 communications satellite logged 250 anomalies in a single day, and GOES-7 lost half its solar array capacity. Aurora was visible as far south as Florida and Cuba at ~25° N geographic latitude. The event became the defining case study in power grid vulnerability to space weather and directly motivated new GIC protection standards."
+  "summary": "The March 13, 1989 geomagnetic storm (Dst −589 nT) drove geomagnetically induced currents that collapsed the Hydro-Québec power grid in 92 seconds, leaving 6 million people without electricity for about 9 hours.",
+  "description": "Active region AR 5395 produced an X15 flare on March 6, 1989 (one of the largest of the cycle) and remained highly active for days. Two CMEs from the region's continued eruptions, associated with an X4.5 flare on March 10 and an M7.3 flare on March 12, arrived at Earth early on March 13 (Boteler 2019) and drove one of the most intense geomagnetic storms of the 20th century (Dst −589 nT, Kp 9). The resulting GICs overwhelmed relay protection systems in the Hydro-Québec power grid; within 92 seconds the entire 735-kV transmission system tripped, leaving approximately 6 million Québec residents without electricity. Power was restored to most within 9 hours, but some regions waited days. The storm simultaneously damaged transformers at the Salem Nuclear Power Plant in New Jersey and caused at least 200 other power system problems across North America. NASA's TDRS-1 communications satellite logged 250 anomalies in a single day, and GOES-7 lost half its solar array capacity. Aurora was visible as far south as Florida and Cuba at ~25° N geographic latitude. Hydro-Québec afterwards recalibrated its protection systems, raised trip levels and installed series compensation on its lines."
 }

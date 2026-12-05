@@ -14,7 +14,7 @@
     {
       "type": "sep",
       "subtype": "Extreme SEP",
-      "details": "Single-year radiocarbon spike in Late-Glacial subfossil pines, estimated ~18% stronger than AD 775 and >500x the largest satellite-era event - the strongest known solar particle event."
+      "details": "Single-year radiocarbon spike in Late-Glacial subfossil pines, estimated ~18% stronger than AD 775 and >500x the largest satellite-era event; the strongest known solar particle event."
     }
   ],
   "noaaGScale": null,
@@ -37,7 +37,7 @@
     {
       "sector": "biological",
       "location": "Global",
-      "description": "The strongest known solar particle event, delivering an unprecedented ionising-radiation dose to the Late-Glacial atmosphere.",
+      "description": "The strongest known solar particle event, delivering the largest known ionising-radiation dose to the Late-Glacial atmosphere.",
       "severity": "extreme"
     },
     {
@@ -68,6 +68,6 @@
       "keyFinding": "Reported the single-year 14C spike at 14,300 cal BP in subfossil pines from the Drouzet (French Alps) and proposed a solar energetic particle origin."
     }
   ],
-  "summary": "A single-year radiocarbon spike in Late-Glacial subfossil trees, dated to ~12350 BC and modelled as roughly 18% stronger than AD 775 - currently the most intense solar particle event known, and the only confirmed example outside the Holocene.",
+  "summary": "A single-year radiocarbon spike in Late-Glacial subfossil trees, dated to ~12350 BC and modelled as roughly 18% stronger than AD 775, currently the most intense solar particle event known, and the only confirmed example outside the Holocene.",
   "description": "Identified by Bard et al. (2023) as a sharp single-year radiocarbon spike at 14,300 cal BP in subfossil Scots pines from the Drouzet watercourse in the southern French Alps, and quantified by Golubenko et al. (2025), the 12350 BC event is currently the strongest known solar particle event and the only one confirmed outside the Holocene. Dating it required a dedicated floating tree-ring chronology and a new glacial-climate carbon-cycle model (SOCOL:14C-Ex), because the period predates the robust part of the IntCal radiocarbon calibration and standard Holocene-tuned models do not apply to Late-Glacial atmospheric conditions. The coincidence of the 14C spike with anomalies in the GRIP Greenland 10Be record supports a solar origin. The modelled magnitude is about 18% greater than the AD 774/775 event and more than 500 times the largest event of the satellite era (January 2005); because the magnitude depends on the new glacial-climate model, the headline figures carry larger model uncertainty than for Holocene events."
 }

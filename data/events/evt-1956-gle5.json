@@ -9,8 +9,8 @@
   ],
   "startDate": "1956-02-23",
   "peakDate": "1956-02-23",
-  "endDate": "1956-02-24",
-  "durationHours": 18,
+  "endDate": "1956-02-26",
+  "durationHours": 72,
   "phenomena": [
     {
       "type": "gle",
@@ -25,16 +25,16 @@
     },
     {
       "type": "sep",
-      "subtype": "S4+",
-      "details": "Extreme solar energetic particle event; estimated proton flux orders of magnitude above S5 threshold at relevant energies."
+      "subtype": "S5",
+      "details": "Extreme solar energetic particle event; no direct proton-flux measurements exist, so the S5 level is an estimate."
     }
   ],
   "noaaGScale": 4,
   "noaaSScale": 5,
   "noaaRScale": null,
   "peakDst": -130,
-  "peakKp": 8,
-  "peakAp": 154,
+  "peakKp": 8.33,
+  "peakAp": 236,
   "peakAE": null,
   "flareClass": null,
   "cmeSpeedKmS": null,
@@ -44,12 +44,12 @@
   "solarCycleNumber": 19,
   "cyclePhase": "ascending",
   "sourceActiveRegion": null,
-  "sunspotNumberDaily": 175,
+  "sunspotNumberDaily": 251,
   "impacts": [
     {
       "sector": "aviation",
       "location": "High latitudes",
-      "description": "Extremely high radiation dose rates at aircraft altitudes over polar routes; estimated effective dose rates of hundreds of mSv/hr – orders of magnitude above safe occupational limits.",
+      "description": "High radiation dose rates at aircraft altitudes over polar routes; model reconstructions give effective doses of several mSv during the first few hours at ~35,000 ft (dose rates of order mSv/h), roughly double that at 50,000 ft.",
       "severity": "extreme",
       "durationHours": 8
     },
@@ -63,7 +63,7 @@
     {
       "sector": "biological",
       "location": "High latitudes",
-      "description": "Radiation dose to personnel at high-latitude surface stations (e.g., polar expeditions) estimated to exceed annual dose limits; potentially the largest radiation dose event of the 20th century at ground level.",
+      "description": "Sharply increased radiation at ground level at high-latitude stations for several hours; GLE #5 is the largest ground-level enhancement on record.",
       "severity": "severe"
     }
   ],
@@ -88,8 +88,8 @@
       "keyFinding": "Assessed the aviation radiation dose implications of the February 1956 event as an upper benchmark for flight safety."
     }
   ],
-  "summary": "The February 23, 1956 solar particle event produced the largest ground-level enhancement ever recorded – a 4554% increase at the Leeds neutron monitor – driven by solar protons accelerated to energies exceeding 10 GeV, far beyond any other event in the modern catalogue.",
-  "description": "At approximately 0330 UT on February 23, 1956, neutron monitors at stations across the globe registered a sudden, dramatic surge in secondary cosmic ray intensity. The Leeds monitor in England recorded a peak increase of 4554% above background – by far the largest in the GLE catalogue of 73 events spanning seven decades. The particle energies extended to at least 10–20 GeV, allowing the protons to deeply penetrate Earth's magnetic field and atmosphere even at mid-latitudes. The associated X-class white-light flare is believed to have accelerated particles in an extremely efficient shock or flare process. The geomagnetic storm was relatively moderate (Dst ~−130 nT), suggesting the particle acceleration and the bulk CME properties were somewhat decoupled. This event remains the benchmark for extreme SEP scenarios in spacecraft shielding design, polar aviation radiation dose assessment, and nuclear facility event planning.",
+  "summary": "The February 23, 1956 solar particle event produced the largest ground-level enhancement ever recorded (a 4554% increase at the Leeds neutron monitor), driven by solar protons accelerated to energies exceeding 10 GeV.",
+  "description": "At approximately 0330 UT on February 23, 1956, neutron monitors at stations across the globe registered a sudden surge in secondary cosmic ray intensity. The Leeds monitor in England recorded a peak increase of 4554% above background, by far the largest of the 77 GLEs catalogued to 2025. The particle energies extended to at least 10–20 GeV, allowing the protons to deeply penetrate Earth's magnetic field and atmosphere even at mid-latitudes. The associated X-class white-light flare was near the Sun's western limb. A geomagnetic storm followed on February 25 (Kp 8+, Dst ~−130 nT), though its solar source is uncertain. The event is used as a worst-case benchmark in aviation radiation dose studies (Copeland & Atwell 2019).",
   "estimatedFields": [
     "noaaSScale",
     "peakDst"

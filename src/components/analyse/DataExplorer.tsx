@@ -40,6 +40,7 @@ const NUMERIC: FieldDef[] = [
   { key: "peakAp", label: "Peak Ap", kind: "number", num: (e) => e.peakAp },
   { key: "peakAE", label: "Peak AE", kind: "number", num: (e) => e.peakAE },
   { key: "cmeSpeedKmS", label: "CME Speed (km/s)", kind: "number", num: (e) => e.cmeSpeedKmS },
+  { key: "transitHours", label: "CME Transit (h)", kind: "number", num: (e) => e.transitHours ?? null },
   { key: "solarWindSpeedPeak", label: "Solar Wind (km/s)", kind: "number", num: (e) => e.solarWindSpeedPeak },
   { key: "bzMin", label: "Bz Min (nT)", kind: "number", num: (e) => e.bzMin },
   { key: "protonFluxPeak", label: "Proton Flux (pfu)", kind: "number", num: (e) => e.protonFluxPeak },
@@ -315,9 +316,9 @@ export default function DataExplorer({ events }: { events: SpaceWeatherEvent[] }
     <div className="glass rounded-xl p-6 space-y-5">
       <div className="flex items-start justify-between gap-4 flex-wrap">
         <div>
-          <h3 className="heading-display text-lg text-foreground mb-1">Data Explorer</h3>
+          <h3 className="heading-display text-lg text-foreground mb-1">Data explorer</h3>
           <p className="text-sm text-foreground/55">
-            Filter, group, and aggregate the catalogue to answer questions directly.
+            Filter the catalogue, group events by any field and summarise each group.
           </p>
         </div>
         <div className="flex gap-1.5 flex-wrap max-w-full">

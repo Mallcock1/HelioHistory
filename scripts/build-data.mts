@@ -51,7 +51,7 @@ const CSV_COLUMNS = [
   "id", "name", "startDate", "peakDate", "endDate", "durationHours",
   "noaaGScale", "noaaSScale", "noaaRScale",
   "peakDst", "peakKp", "peakAp", "peakAE", "flareClass",
-  "cmeSpeedKmS", "solarWindSpeedPeak", "bzMin", "protonFluxPeak",
+  "cmeSpeedKmS", "transitHours", "solarWindSpeedPeak", "bzMin", "protonFluxPeak",
   "solarCycleNumber", "cyclePhase", "sourceActiveRegion", "sunspotNumberDaily",
   "auroraLowestLatitude", "phenomena", "impactCount", "paperCount",
 ] as const;

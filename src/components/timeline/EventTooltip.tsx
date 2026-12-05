@@ -3,7 +3,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import type { SpaceWeatherEvent } from "@/lib/types";
 import { PHENOMENON_CONFIG } from "@/lib/types";
-import { formatEventDate, getEventSeverity } from "@/lib/timeline-utils";
+import { formatEventDate, getEventSeverity, formatKp } from "@/lib/timeline-utils";
 
 interface EventTooltipProps {
   event: SpaceWeatherEvent | null;
@@ -52,7 +52,7 @@ export default function EventTooltip({
             {event.peakDst && (
               <p className="text-xs text-foreground/55 mt-1 font-mono">
                 Dst: {event.peakDst} nT
-                {event.peakKp && ` · Kp: ${event.peakKp}`}
+                {event.peakKp && ` · Kp: ${formatKp(event.peakKp)}`}
               </p>
             )}
             <div className="flex mt-1.5 gap-0.5">

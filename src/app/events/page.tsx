@@ -5,7 +5,7 @@ import { EVENTS } from "@/data/events";
 import NavBar from "@/components/NavBar";
 import { PHENOMENON_CONFIG } from "@/lib/types";
 import type { SpaceWeatherEvent, PhenomenonType } from "@/lib/types";
-import { formatEventDate, getEventSeverity, dateToYear, isEstimated, ESTIMATED_HINT } from "@/lib/timeline-utils";
+import { formatEventDate, getEventSeverity, dateToYear, isEstimated, ESTIMATED_HINT, formatKp } from "@/lib/timeline-utils";
 import { Badge } from "@/components/ui/badge";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import EventDetailPanel from "@/components/timeline/EventDetailPanel";
@@ -102,7 +102,7 @@ export default function EventsPage() {
 
   return (
     <div className="h-screen w-screen flex flex-col overflow-hidden relative">
-      <NavBar eventCount={EVENTS.length} />
+      <NavBar />
 
       <div className="flex-1 flex flex-col overflow-hidden">
         {/* Filter bar */}
@@ -326,15 +326,15 @@ export default function EventsPage() {
                         {event.peakKp ? (
                           <span
                             className={
-                              event.peakKp >= 8
+                              Math.round(event.peakKp) >= 8
                                 ? "text-severity-extreme"
-                                : event.peakKp >= 6
+                                : Math.round(event.peakKp) >= 6
                                   ? "text-severity-strong"
                                   : "text-foreground/60"
                             }
                           >
                             {isEstimated(event, "peakKp") && <span title={ESTIMATED_HINT}>≈</span>}
-                            {event.peakKp}
+                            {formatKp(event.peakKp)}
                           </span>
                         ) : (
                           <span className="text-foreground/40">–</span>

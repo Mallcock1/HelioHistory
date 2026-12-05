@@ -3,7 +3,7 @@
 import { motion, AnimatePresence } from "framer-motion";
 import type { SpaceWeatherEvent } from "@/lib/types";
 import { PHENOMENON_CONFIG, G_SCALE_LABELS } from "@/lib/types";
-import { formatEventDate, isEstimated, ESTIMATED_HINT } from "@/lib/timeline-utils";
+import { formatEventDate, isEstimated, ESTIMATED_HINT, formatKp } from "@/lib/timeline-utils";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 import { ScrollArea } from "@/components/ui/scroll-area";
@@ -58,19 +58,6 @@ function ImpactCard({
 }: {
   impact: SpaceWeatherEvent["impacts"][number];
 }) {
-  const sectorIcons: Record<string, string> = {
-    power: "⚡",
-    satellite: "🛰️",
-    aviation: "✈️",
-    communications: "📡",
-    navigation: "🧭",
-    pipeline: "🔧",
-    aurora: "🌌",
-    cultural: "📜",
-    biological: "🧬",
-    military: "🎖️",
-  };
-
   const severityColors: Record<string, string> = {
     minor: "border-severity-minor/30 bg-severity-minor/5",
     moderate: "border-severity-moderate/30 bg-severity-moderate/5",
@@ -83,7 +70,6 @@ function ImpactCard({
       className={`rounded-lg border p-3 ${severityColors[impact.severity] || "border-overlay/10"}`}
     >
       <div className="flex items-center gap-2 mb-1">
-        <span className="text-sm">{sectorIcons[impact.sector] || "📋"}</span>
         <span className="text-xs font-medium uppercase tracking-wider text-foreground/60">
           {impact.sector}
         </span>
@@ -218,14 +204,14 @@ export default function EventDetailPanel({
 
               <Separator className="bg-overlay/10" />
 
-              {/* Key Indices */}
+              {/* Key indices */}
               <div>
                 <h3 className="text-xs uppercase tracking-wider text-foreground/55 mb-3">
-                  Key Indices
+                  Key indices
                 </h3>
                 <div className="grid grid-cols-2 gap-2">
                   <IndexCard label="Peak Dst" value={event.peakDst} unit="nT" estimated={isEstimated(event, "peakDst")} />
-                  <IndexCard label="Peak Kp" value={event.peakKp} estimated={isEstimated(event, "peakKp")} />
+                  <IndexCard label="Peak Kp" value={event.peakKp === null ? null : formatKp(event.peakKp)} estimated={isEstimated(event, "peakKp")} />
                   <IndexCard label="Peak Ap" value={event.peakAp} estimated={isEstimated(event, "peakAp")} />
                   <IndexCard label="Flare Class" value={event.flareClass} estimated={isEstimated(event, "flareClass")} />
                   <IndexCard
@@ -233,6 +219,12 @@ export default function EventDetailPanel({
                     value={event.cmeSpeedKmS}
                     unit="km/s"
                     estimated={isEstimated(event, "cmeSpeedKmS")}
+                  />
+                  <IndexCard
+                    label="CME Transit"
+                    value={event.transitHours ?? null}
+                    unit="h"
+                    estimated={isEstimated(event, "transitHours")}
                   />
                   <IndexCard
                     label="Solar Wind"
@@ -261,10 +253,10 @@ export default function EventDetailPanel({
 
               <Separator className="bg-overlay/10" />
 
-              {/* Solar Context */}
+              {/* Solar context */}
               <div>
                 <h3 className="text-xs uppercase tracking-wider text-foreground/55 mb-3">
-                  Solar Context
+                  Solar context
                 </h3>
                 <div className="grid grid-cols-2 gap-2">
                   <IndexCard
@@ -296,10 +288,9 @@ export default function EventDetailPanel({
                   <Separator className="bg-overlay/10" />
                   <div>
                     <h3 className="text-xs uppercase tracking-wider text-foreground/55 mb-3">
-                      Aurora Visibility
+                      Aurora visibility
                     </h3>
-                    <div className="glass rounded-lg p-3 flex items-center gap-3">
-                      <span className="text-2xl">🌌</span>
+                    <div className="glass rounded-lg p-3">
                       <div>
                         <p className="text-sm text-foreground/80">
                           Visible to{" "}
@@ -310,9 +301,9 @@ export default function EventDetailPanel({
                         </p>
                         <p className="text-xs text-foreground/55">
                           {event.auroraLowestLatitude <= 20
-                            ? "Tropical aurora – extremely rare"
+                            ? "Tropical aurora (very rare)"
                             : event.auroraLowestLatitude <= 30
-                              ? "Subtropical aurora – very rare"
+                              ? "Subtropical aurora (rare)"
                               : event.auroraLowestLatitude <= 40
                                 ? "Mid-latitude aurora"
                                 : "High-latitude aurora"}
@@ -342,7 +333,7 @@ export default function EventDetailPanel({
                     <Separator className="bg-overlay/10" />
                     <div>
                       <h3 className="text-xs uppercase tracking-wider text-foreground/55 mb-3">
-                        Time Series Data
+                        Time series data
                       </h3>
                       {hasData ? (
                         <div className="space-y-4">
@@ -404,7 +395,7 @@ export default function EventDetailPanel({
                   <Separator className="bg-overlay/10" />
                   <div>
                     <h3 className="text-xs uppercase tracking-wider text-foreground/55 mb-3">
-                      Scientific References ({event.papers.length})
+                      Scientific references ({event.papers.length})
                     </h3>
                     <div className="space-y-3">
                       {event.papers.map((paper, i) => (

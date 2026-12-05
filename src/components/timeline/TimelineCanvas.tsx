@@ -17,7 +17,6 @@ import {
   getEventColor,
   getEventSeverity,
   getVisibleEvents,
-  formatYear,
   getVerticalMetricValue,
   currentDecimalYear,
   VERTICAL_METRIC_LABELS,
@@ -1297,12 +1296,6 @@ export default function TimelineCanvas({
     // ── Viewport info ──
     ctx.fillStyle = isDark ? "rgba(255,255,255,0.55)" : "rgba(0,0,0,0.55)";
     ctx.font = `400 ${11 * dpr}px system-ui, sans-serif`;
-    ctx.textAlign = "right";
-    ctx.fillText(
-      `${formatYear(viewport.start)} – ${formatYear(viewport.end)}`,
-      w - 16 * dpr,
-      24 * dpr
-    );
     ctx.textAlign = "left";
     ctx.fillText(zoomLevel.toUpperCase(), plotLeft + 8 * dpr, 24 * dpr);
   }, [
@@ -1380,7 +1373,7 @@ export default function TimelineCanvas({
           onClick={() => setViewport({ start: MIN_YEAR, end: MAX_YEAR })}
           className="h-8 px-3 rounded-lg glass-strong flex items-center justify-center text-foreground/55 hover:text-foreground hover:bg-overlay/[0.08] transition-all text-[11px] tracking-wider uppercase"
         >
-          Fit All
+          Fit all
         </button>
       </div>
 

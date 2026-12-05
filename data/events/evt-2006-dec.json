@@ -21,8 +21,8 @@
     },
     {
       "type": "sep",
-      "subtype": "S2",
-      "details": "Moderate SEP event; GLE #70 detected at high-latitude neutron monitors."
+      "subtype": "S3",
+      "details": "Strong SEP event after the X9.0 flare, with >10 MeV flux peaking at 1980 pfu on December 7; a second SEP event (698 pfu) accompanied the December 13 X3.4 flare and GLE #70."
     },
     {
       "type": "gle",
@@ -31,31 +31,32 @@
     },
     {
       "type": "radio_blackout",
-      "subtype": "R4",
-      "details": "Severe R4 radio blackout on the sunlit hemisphere during the X9.0 flare."
+      "subtype": "R3",
+      "details": "Strong R3 radio blackout on the sunlit hemisphere during the X9.0 flare."
     }
   ],
   "noaaGScale": 4,
   "noaaSScale": 3,
   "noaaRScale": 3,
   "peakDst": -162,
-  "peakKp": 8,
-  "peakAp": 132,
+  "peakKp": 8.33,
+  "peakAp": 236,
   "peakAE": 1800,
   "flareClass": "X9.0",
   "cmeSpeedKmS": 1774,
+  "transitHours": 36.0,
   "solarWindSpeedPeak": 750,
   "bzMin": -28,
   "protonFluxPeak": 1980,
   "solarCycleNumber": 23,
   "cyclePhase": "minimum",
   "sourceActiveRegion": "AR 10930",
-  "sunspotNumberDaily": 89,
+  "sunspotNumberDaily": 54,
   "impacts": [
     {
       "sector": "communications",
       "location": "Global (sunlit hemisphere)",
-      "description": "R3 strong radio blackout disrupted shortwave HF communications for several hours; GPS navigation errors were measured to be up to 50 m during the X-ray pulse peak.",
+      "description": "R3 strong radio blackout disrupted shortwave HF communications for several hours.",
       "severity": "severe",
       "durationHours": 6
     },
@@ -88,6 +89,6 @@
       "keyFinding": "Neutron-monitor analysis of GLE 70 (13 December 2006), deriving its spectrum and anisotropy."
     }
   ],
-  "summary": "The December 2006 X9.0 flare and GLE #70, occurring unexpectedly near Solar Cycle 23/24 minimum from isolated active region AR 10930, demonstrated that large solar events can occur at any phase of the solar cycle and disrupted GPS accuracy globally.",
-  "description": "Active region AR 10930, appearing in an otherwise quiet Sun near the transition between Solar Cycles 23 and 24, produced an X9.0 flare on December 5, 2006 – one of the largest of the entire cycle, yet occurring at or near solar minimum. The flare caused an R3 strong radio blackout on the sunlit hemisphere and measurable GPS positioning errors of up to 50 m due to ionospheric disturbances. An associated fast CME (~1774 km/s) drove a severe (G4) geomagnetic storm (Dst −162 nT) on December 14–15. A separate X3.4 flare on December 13 from the same active region (AR 10930) produced GLE #70, with >100% enhancements at high-latitude neutron monitors. The December 2006 events served as an important reminder that infrastructure planners cannot assume quiescence near solar minimum and that isolated, powerful active regions can produce extreme events out of cycle phase."
+  "summary": "The December 2006 X9.0 flare and GLE #70 came unexpectedly from the isolated active region AR 10930 near the Solar Cycle 23/24 minimum. The activity degraded GPS accuracy and drove a G4 geomagnetic storm on December 14–15.",
+  "description": "Active region AR 10930, appearing in an otherwise quiet Sun near the transition between Solar Cycles 23 and 24, produced an X9.0 flare on December 5, 2006, one of the largest of the entire cycle, at or near solar minimum. The flare caused an R3 strong radio blackout on the sunlit hemisphere and GPS positioning errors due to ionospheric disturbances. A separate X3.4 flare on December 13 from the same active region produced GLE #70, with >100% enhancements at high-latitude neutron monitors; its fast CME (~1774 km/s) drove a severe (G4) geomagnetic storm (Dst −162 nT) on December 14–15."
 }

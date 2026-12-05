@@ -19,11 +19,11 @@
     },
     {
       "type": "solar_flare",
-      "details": "Large solar flare inferred from sudden ionospheric disturbance records."
+      "details": "Source eruption inferred from contemporary solar and magnetic observations (Love et al. 2019); no direct flare classification exists."
     },
     {
       "type": "cme",
-      "details": "Fast CME inferred from rapid geomagnetic storm onset."
+      "details": "Fast interplanetary CME inferred, with a mean Sun-to-Earth speed of ~1,679 km/s (Love et al. 2019)."
     }
   ],
   "noaaGScale": 5,
@@ -34,7 +34,8 @@
   "peakAp": null,
   "peakAE": null,
   "flareClass": null,
-  "cmeSpeedKmS": null,
+  "cmeSpeedKmS": 1728,
+  "transitHours": 24.8,
   "solarWindSpeedPeak": null,
   "bzMin": null,
   "protonFluxPeak": null,
@@ -46,17 +47,17 @@
     {
       "sector": "communications",
       "location": "Global",
-      "description": "Widespread telegraph disruptions across North America, Europe, and Asia; comparable in some measures to the Carrington Event for telegraph impacts.",
+      "description": "Widespread telegraph disruptions across North America, Europe, and Asia, concentrated in the storm's main and early recovery phases.",
       "severity": "severe"
     },
     {
       "sector": "aurora",
       "location": "Global",
-      "description": "Aurora observed at very low latitudes across both hemispheres; reported from Japan, southern Europe, and the southern United States.",
+      "description": "Aurora observed at very low latitudes in both hemispheres, including at Matsuyama, Japan (~23° magnetic latitude); a report from Singapore is considered doubtful.",
       "severity": "extreme"
     }
   ],
-  "auroraLowestLatitude": 25,
+  "auroraLowestLatitude": 23,
   "timeSeries": [],
   "images": [],
   "papers": [
@@ -75,13 +76,23 @@
       "year": 2019,
       "journal": "Space Weather",
       "keyFinding": "Estimated the storm-time disturbance of the September 1909 superstorm at approximately −595 nT from low-latitude magnetograms."
+    },
+    {
+      "doi": "10.1007/s41116-022-00033-8",
+      "title": "Extreme solar events",
+      "authors": "Cliver, E. W., Schrijver, C. J., Shibata, K., Usoskin, I. G.",
+      "year": 2022,
+      "journal": "Living Reviews in Solar Physics",
+      "keyFinding": "Table 5 (fast-transit events, reproduced from Gopalswamy et al. 2005) lists a flare-to-sudden-commencement transit of 25.6 h and an inferred CME speed of 1,728 km/s for this event."
     }
   ],
-  "summary": "The September 1909 great geomagnetic storm (estimated Dst ~ −595 nT) caused worldwide telegraph disruptions and aurora visible at very low latitudes, making it comparable in some measures to the 1859 Carrington Event.",
-  "description": "A major geomagnetic storm struck Earth on September 25, 1909, during the descending phase of Solar Cycle 14 (which peaked in 1906). Recent reconstruction of contemporary magnetograms by Hayakawa et al. (2019) and Love et al. (2019) estimates a Dst of approximately −595 nT, placing it among the most intense storms in the 20th century record. Telegraph systems worldwide experienced severe interference, with reports of equipment damage and operators receiving shocks reminiscent of Carrington Event accounts. Aurora was reported at remarkably low latitudes across both hemispheres, including from Japan, southern Europe, and the southern United States. The event demonstrates that Carrington-class storms are not as rare as once believed.",
+  "summary": "The September 1909 great geomagnetic storm (estimated Dst ~ −595 nT, comparable to the March 1989 storm) caused worldwide telegraph disruptions and aurora visible at very low latitudes.",
+  "description": "A major geomagnetic storm struck Earth on September 25, 1909, during the descending phase of Solar Cycle 14 (which peaked in 1906). Recent reconstruction of contemporary magnetograms by Hayakawa et al. (2019) and Love et al. (2019) estimates a Dst of approximately −595 nT, placing it among the most intense storms in the 20th century record. Love et al. (2019) note that this is comparable to the −589 nT of March 1989, the most intense storm of the space age by Dst. Telegraph systems worldwide experienced severe interference. Aurora was reported at very low latitudes in both hemispheres, down to about 23° magnetic latitude at Matsuyama, Japan.",
   "estimatedFields": [
     "peakDst",
     "peakKp",
-    "noaaGScale"
+    "noaaGScale",
+    "cmeSpeedKmS",
+    "transitHours"
   ]
 }

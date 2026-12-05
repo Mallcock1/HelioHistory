@@ -155,14 +155,27 @@ export function getEventColor(event: SpaceWeatherEvent): string {
   return colors[event.phenomena[0].type] || "#6b7280";
 }
 
+/**
+ * Kp is stored in thirds (8.33 = 8+, 8.67 = 9-, 9 = 9o); show it in the
+ * standard notation used by GFZ and NOAA.
+ */
+export function formatKp(kp: number | null | undefined): string {
+  if (kp === null || kp === undefined) return "–";
+  const whole = Math.round(kp);
+  const third = kp - whole;
+  return `${whole}${third > 0.1 ? "+" : third < -0.1 ? "−" : "o"}`;
+}
+
 /** Get severity as 1-5 from event indices */
 export function getEventSeverity(event: SpaceWeatherEvent): number {
   if (event.noaaGScale) return event.noaaGScale;
   if (event.peakKp) {
+    // Same thresholds as the NOAA G-scale: 9o only for the top level; 9- counts as 8.
+    const kpClass = Math.round(event.peakKp);
     if (event.peakKp >= 9) return 5;
-    if (event.peakKp >= 8) return 4;
-    if (event.peakKp >= 7) return 3;
-    if (event.peakKp >= 5) return 2;
+    if (kpClass >= 8) return 4;
+    if (kpClass >= 7) return 3;
+    if (kpClass >= 5) return 2;
     return 1;
   }
   if (event.peakDst) {

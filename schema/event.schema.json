@@ -97,7 +97,16 @@
       "description": "GOES soft X-ray flare class. Magnitude optional for older events; '>' and '+' denote estimates/saturation. e.g. X45, M9.3, X20+, >X10, X.",
       "pattern": "^[><]?[ABCMX][0-9]*(\\.[0-9]+)?\\+?$"
     },
-    "cmeSpeedKmS": { "type": ["number", "null"], "minimum": 0 },
+    "cmeSpeedKmS": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "description": "Near-Sun CME launch speed, km/s. SOHO/LASCO CDAW linear speed from 1996; published estimates before (list in estimatedFields)."
+    },
+    "transitHours": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "description": "Optional. Sun-to-Earth CME transit time, hours, from flare/CME onset to shock or storm sudden commencement at Earth."
+    },
     "solarWindSpeedPeak": { "type": ["number", "null"], "minimum": 0 },
     "bzMin": { "type": ["number", "null"] },
     "protonFluxPeak": { "type": ["number", "null"], "minimum": 0 },

@@ -96,6 +96,8 @@ export interface SpaceWeatherEvent {
   peakAE: number | null;
   flareClass: string | null;
   cmeSpeedKmS: number | null;
+  /** Sun-to-Earth CME transit time, hours (optional). */
+  transitHours?: number | null;
   solarWindSpeedPeak: number | null;
   bzMin: number | null;
   protonFluxPeak: number | null;

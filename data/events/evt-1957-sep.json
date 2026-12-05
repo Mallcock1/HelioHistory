@@ -15,7 +15,7 @@
   "phenomena": [
     {
       "type": "geomag_storm",
-      "subtype": "G5",
+      "subtype": "G4",
       "details": "One of the most intense storms of Solar Cycle 19, the strongest solar cycle on record. Dst ~ −427 nT."
     },
     {
@@ -23,11 +23,11 @@
       "details": "Major solar flare from highly active solar disk during the maximum of SC19."
     }
   ],
-  "noaaGScale": 5,
+  "noaaGScale": 4,
   "noaaSScale": null,
   "noaaRScale": null,
   "peakDst": -427,
-  "peakKp": 9,
+  "peakKp": 8.67,
   "peakAp": 300,
   "peakAE": null,
   "flareClass": null,
@@ -38,7 +38,7 @@
   "solarCycleNumber": 19,
   "cyclePhase": "maximum",
   "sourceActiveRegion": null,
-  "sunspotNumberDaily": 253,
+  "sunspotNumberDaily": 357,
   "impacts": [
     {
       "sector": "communications",
@@ -49,13 +49,13 @@
     {
       "sector": "aurora",
       "location": "Global",
-      "description": "Aurora visible at very low latitudes; the event occurred during the International Geophysical Year, resulting in exceptional scientific documentation.",
+      "description": "Aurora visible at very low latitudes; because the event occurred during the International Geophysical Year, it was recorded by an unusually dense network of all-sky cameras and other instruments.",
       "severity": "extreme"
     },
     {
       "sector": "power",
       "location": "North America, Europe",
-      "description": "GIC effects detected in power transmission lines and telegraph cables; early reports of transformer anomalies in North American grids.",
+      "description": "GIC effects detected in power transmission lines and telegraph cables.",
       "severity": "moderate"
     }
   ],
@@ -72,6 +72,6 @@
       "keyFinding": "Foundational analysis of ring-current development during the great IGY-era storms, including September 1957, establishing the modern picture of storm main-phase morphology."
     }
   ],
-  "summary": "The September 1957 great storm (Dst ~ −427 nT) was one of the first major events of the space age, occurring during the International Geophysical Year and the maximum of Solar Cycle 19 – the strongest solar cycle on record – providing unprecedented scientific documentation of an extreme geomagnetic storm.",
-  "description": "On September 13, 1957, during the maximum of Solar Cycle 19 (the strongest solar cycle in the sunspot record), an extreme geomagnetic storm drove the Dst index to approximately −427 nT. The event coincided with the International Geophysical Year (IGY, 1957–1958), a landmark international scientific collaboration that had deployed an unprecedented network of geophysical observing stations worldwide. As a result, this storm was among the best-documented severe space weather events up to that time, with comprehensive magnetometer, ionosonde, and aurora camera data collected globally. The storm caused severe HF radio blackouts and produced aurora at very low latitudes. Akasofu and Chapman's subsequent analysis of this event helped establish foundational understanding of geomagnetic storm morphology."
+  "summary": "The September 1957 great storm (Dst ~ −427 nT), one of the first extreme storms in the official Dst record (which begins in 1957), occurred during the International Geophysical Year and the maximum of Solar Cycle 19, the strongest solar cycle on record.",
+  "description": "On September 13, 1957, during the maximum of Solar Cycle 19 (the strongest solar cycle in the sunspot record), a severe geomagnetic storm drove the Dst index to approximately −427 nT. The event coincided with the International Geophysical Year (IGY, 1957–1958), an international scientific collaboration that had greatly expanded the network of geophysical observing stations worldwide. This storm was therefore among the best-documented severe space weather events up to that time, with comprehensive magnetometer, ionosonde, and aurora camera data collected globally. The storm caused severe HF radio blackouts and produced aurora at very low latitudes. Akasofu and Chapman's subsequent analysis of this event contributed to the description of geomagnetic storm morphology."
 }

@@ -1,8 +1,7 @@
 # Contributing to HelioHistory
 
-Thank you for helping build an open record of space weather history! Both
-**data** contributions (new events, corrections, better sources) and **code**
-contributions (app features, tooling) are welcome.
+Data contributions (new events, corrections, better sources) and code
+contributions (app features, tooling) are both welcome.
 
 By contributing you agree that your contributions are licensed under the
 project's licenses: code under [MIT](LICENSE), data under [CC BY 4.0](LICENSE-DATA).
@@ -32,8 +31,6 @@ field documentation is in [`data/README.md`](data/README.md).
 
 ### Sourcing standard
 
-This is what makes the catalogue trustworthy:
-
 - **Every quantitative claim must be traceable to a citable source.** Add it to
   the event's `papers[]` array (DOI preferred). The validator warns if an event
   has indices or flare data but no `papers`.
@@ -41,7 +38,9 @@ This is what makes the catalogue trustworthy:
   (WDC Kyoto for Dst, GFZ Potsdam for Kp, NOAA SWPC, NMDB, etc.).
 - **Copy reference metadata from the DOI record, not from memory.** Look the
   paper up on CrossRef or ADS, paste the DOI, and take title/authors/year from
-  the resolved record. CI resolves every DOI and fails on a mismatch.
+  the resolved record. CI fails if a DOI does not resolve on CrossRef or its
+  registered title does not match the one you entered. Authors and year are
+  not checked automatically, so copy them carefully.
 - For **pre-instrumental or reconstructed** events, report the published
   estimate, describe its uncertainty in `description` (e.g. a Dst range), and
   list the field in `estimatedFields` so the app marks it as approximate.

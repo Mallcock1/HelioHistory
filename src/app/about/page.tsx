@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 import CopyButton from "@/components/CopyButton";
@@ -19,12 +20,12 @@ const EARLIEST_YEAR = Math.min(...EVENTS.map((e) => dateToYear(e.startDate)));
 const DATA_SOURCES = [
   {
     name: "WDC-SILSO, Royal Observatory of Belgium",
-    what: "Monthly and yearly total sunspot numbers (v2.0) and yearly group numbers – the solar-cycle backdrop of the timeline from 1610.",
+    what: "Monthly and yearly total sunspot numbers (v2.0) and yearly group numbers. Used as the timeline's solar-cycle backdrop from 1610.",
     href: "https://www.sidc.be/SILSO/",
   },
   {
     name: "Usoskin et al. (2021), A&A 649, A141",
-    what: "Annual sunspot numbers 971–1899 reconstructed from tree-ring radiocarbon (CDS J/A+A/649/A141) – the dashed ¹⁴C series before 1610.",
+    what: "Annual sunspot numbers 971–1899 reconstructed from tree-ring radiocarbon (CDS J/A+A/649/A141). Shown as the dashed ¹⁴C series before 1610.",
     href: "https://doi.org/10.1051/0004-6361/202140711",
   },
   {
@@ -38,7 +39,7 @@ const DATA_SOURCES = [
     href: "https://kp.gfz-potsdam.de/",
   },
   {
-    name: "NMDB – Neutron Monitor Database",
+    name: "NMDB (Neutron Monitor Database)",
     what: "Ground-level enhancement profiles from Oulu and Dome C; modelled profiles are labelled as such.",
     href: "https://www.nmdb.eu/",
   },
@@ -90,22 +91,18 @@ export default function AboutPage() {
 
   return (
     <div className="h-screen w-screen flex flex-col overflow-hidden">
-      <NavBar eventCount={EVENTS.length} />
+      <NavBar />
 
       <div className="flex-1 overflow-auto">
         <div className="max-w-3xl mx-auto px-8 py-8 space-y-8">
           {/* Mission */}
           <div className="space-y-3">
             <h1 className="heading-display-lg text-3xl text-foreground">
-              About &amp; Data
+              About and data
             </h1>
             <p className="text-sm text-foreground/70 leading-relaxed">
               HelioHistory is an open catalogue of major space weather events,
-              from the last Ice Age to the present. Each record carries the
-              geomagnetic indices, solar context, terrestrial impacts and
-              scientific references behind it. The data are published as JSON
-              and CSV against a public schema, so anyone can analyse and build
-              on them.
+              from the last Ice Age to the present.
             </p>
             <div className="flex flex-wrap gap-x-6 gap-y-1 text-xs text-foreground/55 pt-1">
               <span>
@@ -137,7 +134,7 @@ export default function AboutPage() {
                   rel="noopener noreferrer"
                   className="text-xs text-solar hover:text-solar-bright transition-colors"
                 >
-                  View licence →
+                  View licence
                 </a>
               </div>
               <div className="glass rounded-lg p-4 space-y-1.5">
@@ -156,7 +153,7 @@ export default function AboutPage() {
                   rel="noopener noreferrer"
                   className="text-xs text-solar hover:text-solar-bright transition-colors"
                 >
-                  View licence →
+                  View licence
                 </a>
               </div>
             </div>
@@ -214,7 +211,7 @@ export default function AboutPage() {
                     <p className="text-xs text-foreground/55 mt-0.5">{d.desc}</p>
                   </div>
                   <span className="text-xs text-foreground/55 group-hover:text-foreground/80 transition-colors">
-                    Download ↓
+                    Download
                   </span>
                 </a>
               ))}
@@ -239,7 +236,7 @@ export default function AboutPage() {
                   >
                     {d.name}
                   </a>
-                  <span className="text-foreground/60"> — {d.what}</span>
+                  <span className="text-foreground/60">: {d.what}</span>
                 </li>
               ))}
             </ul>
@@ -288,21 +285,36 @@ export default function AboutPage() {
               , with thanks to the researchers and observatories whose work the
               catalogue compiles.
             </p>
-            <p className="text-sm text-foreground/60 leading-relaxed">
-              HelioHistory is powered by{" "}
+            <div className="flex items-start gap-4">
               <a
                 href="https://www.hoplonspace.com/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-foreground/85 hover:text-solar transition-colors"
+                className="shrink-0"
+                aria-label="Hoplon Space"
               >
-                Hoplon Space
+                <Image
+                  src="/partners/hoplon.png"
+                  alt="Hoplon Space logo"
+                  width={72}
+                  height={72}
+                  className="rounded-md"
+                />
               </a>
-              , a space weather education and resilience company, which hosts
-              and promotes the project. The catalogue, its content and its code
-              remain an independent open project: Hoplon does not author or
-              edit the data.
-            </p>
+              <p className="text-sm text-foreground/60 leading-relaxed">
+                HelioHistory is supported by{" "}
+                <a
+                  href="https://www.hoplonspace.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-foreground/85 hover:text-solar transition-colors"
+                >
+                  Hoplon Space
+                </a>
+                , a space weather education and resilience company, which
+                promotes the project. Hoplon does not write or edit the data.
+              </p>
+            </div>
           </Section>
 
           <Footer />

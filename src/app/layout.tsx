@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { ThemeProvider } from "@/lib/theme";
+import { EVENTS } from "@/data/events";
 import "./globals.css";
 
 const inter = Inter({
@@ -22,8 +23,7 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   title: "HelioHistory – A space weather living archive",
-  description:
-    "An interactive timeline exploring historical space weather events, their impacts, and scientific data from the last Ice Age to the present.",
+  description: `An open catalogue of ${EVENTS.length} major space weather events over the last 14,000 years, with geomagnetic indices, impacts and sources, and free JSON and CSV downloads.`,
 };
 
 export default function RootLayout({

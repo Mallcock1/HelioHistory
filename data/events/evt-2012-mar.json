@@ -19,35 +19,36 @@
     },
     {
       "type": "cme",
-      "details": "Fast Earth-directed CME, ~1300 km/s."
+      "details": "Fast Earth-directed CME, ~2700 km/s."
     },
     {
       "type": "geomag_storm",
-      "subtype": "G3",
-      "details": "Strong G3 geomagnetic storm with Dst ~ −131 nT (WDC Kyoto) on March 9."
+      "subtype": "G4",
+      "details": "Severe G4 geomagnetic storm with Dst ~ −145 nT (WDC Kyoto final) on March 9."
     },
     {
       "type": "sep",
       "subtype": "S3",
-      "details": "Strong SEP event with >10 MeV proton flux exceeding 6000 pfu."
+      "details": "Strong SEP event with >10 MeV proton flux peaking at 6530 pfu."
     }
   ],
-  "noaaGScale": 3,
+  "noaaGScale": 4,
   "noaaSScale": 3,
   "noaaRScale": 3,
-  "peakDst": -131,
-  "peakKp": 7,
-  "peakAp": 130,
+  "peakDst": -145,
+  "peakKp": 8,
+  "peakAp": 207,
   "peakAE": 2500,
   "flareClass": "X5.4",
-  "cmeSpeedKmS": 1300,
+  "cmeSpeedKmS": 2684,
+  "transitHours": 35.0,
   "solarWindSpeedPeak": 700,
   "bzMin": -18,
   "protonFluxPeak": 6530,
   "solarCycleNumber": 24,
   "cyclePhase": "ascending",
   "sourceActiveRegion": "AR 11429",
-  "sunspotNumberDaily": 70,
+  "sunspotNumberDaily": 110,
   "impacts": [
     {
       "sector": "communications",
@@ -70,7 +71,7 @@
     {
       "sector": "aurora",
       "location": "Mid-latitudes",
-      "description": "Aurora observed at mid-latitudes in North America and Europe during the G3 storm phase.",
+      "description": "Aurora observed at mid-latitudes in North America and Europe during the G4 storm phase.",
       "severity": "moderate"
     }
   ],
@@ -87,6 +88,6 @@
       "keyFinding": "Comprehensive Sun-to-Earth analysis of the 7 March 2012 eruptions from AR 11429 and the resulting geomagnetic storm."
     }
   ],
-  "summary": "The March 2012 storm, driven by an X5.4 flare from AR 11429 and a fast CME, produced a G3 storm (Dst ~ −131 nT) with a significant SEP event (>6000 pfu), causing radio blackouts, aviation radiation alerts, and aurora at mid-latitudes.",
-  "description": "On March 7, 2012, AR 11429 produced an X5.4 flare followed closely by an X1.3 flare, launching fast Earth-directed CMEs. The resulting geomagnetic storm on March 9 reached G3 level with Dst ~ −131 nT and Kp 7. A significant SEP event produced >10 MeV proton flux exceeding 6,500 pfu, prompting the FAA to issue radiation advisories and airlines to reroute some polar flights. HF radio communications were severely disrupted. The event was extensively observed by SDO and other heliophysics spacecraft, providing rich multi-point data. This was one of the strongest events of Solar Cycle 24's ascending phase and demonstrated that even a relatively weak solar cycle could produce significant compound space weather events."
+  "summary": "The March 2012 storm, driven by an X5.4 flare from AR 11429 and a fast CME, produced a G4 storm (Dst ~ −145 nT) with a significant SEP event (>6000 pfu), causing radio blackouts, aviation radiation alerts, and aurora at mid-latitudes.",
+  "description": "On March 7, 2012, AR 11429 produced an X5.4 flare followed closely by an X1.3 flare, launching fast Earth-directed CMEs. The resulting geomagnetic storm on March 9 reached G4 level with Dst ~ −145 nT and Kp 8o. A significant SEP event produced >10 MeV proton flux exceeding 6,500 pfu, prompting the FAA to issue radiation advisories and airlines to reroute some polar flights. HF radio communications were severely disrupted. The event was observed by SDO and other heliophysics spacecraft. This was one of the strongest events of Solar Cycle 24's ascending phase."
 }

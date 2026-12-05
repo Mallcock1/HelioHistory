@@ -16,8 +16,8 @@
     {
       "type": "solar_flare",
       "subtype": "X-class",
-      "details": "Intense X-class flare producing powerful solar radio burst that jammed BMEWS radars.",
-      "peakTime": "1967-05-23T16:00:00Z"
+      "details": "Three pulses of flaring from McMath Region 8818 (~18:05–23:00 UT, including a white-light flare at 18:40 UT) produced a record solar radio burst that interfered with BMEWS radars.",
+      "peakTime": "1967-05-23T18:40:00Z"
     },
     {
       "type": "geomag_storm",
@@ -30,7 +30,7 @@
     },
     {
       "type": "sep",
-      "details": "S3 radiation storm."
+      "details": "S1-level radiation storm from 24 May, rising to S3 after a further eruption on 28 May (Knipp et al. 2016)."
     }
   ],
   "noaaGScale": 5,
@@ -38,22 +38,23 @@
   "noaaRScale": null,
   "peakDst": -387,
   "peakKp": 9,
-  "peakAp": 236,
+  "peakAp": 400,
   "peakAE": null,
   "flareClass": null,
   "cmeSpeedKmS": null,
+  "transitHours": 39.6,
   "solarWindSpeedPeak": null,
   "bzMin": null,
   "protonFluxPeak": 1000,
   "solarCycleNumber": 20,
   "cyclePhase": "ascending",
   "sourceActiveRegion": null,
-  "sunspotNumberDaily": 112,
+  "sunspotNumberDaily": 246,
   "impacts": [
     {
       "sector": "military",
       "location": "Alaska, Greenland, United Kingdom (BMEWS sites)",
-      "description": "Ballistic Missile Early Warning System (BMEWS) radars at Thule (Greenland), Clear (Alaska), and Fylingdales (UK) were jammed by intense solar radio emission; US Air Force Strategic Air Command scrambled nuclear bombers before solar forecasters at ESSA's Space Disturbances Laboratory identified the jamming as solar in origin, averting a potential nuclear confrontation.",
+      "description": "Ballistic Missile Early Warning System (BMEWS) radars at Thule (Greenland), Clear (Alaska), and Fylingdales (UK) were disrupted by intense solar radio emission, which was initially treated as possible jamming. According to Knipp et al. (2016), aircraft were readied for launch until US Air Force (NORAD/Air Weather Service) solar forecasters convinced commanders that the Sun was the likely cause, after which the aircraft returned to normal alert.",
       "severity": "extreme",
       "durationHours": 6
     },
@@ -66,8 +67,8 @@
     },
     {
       "sector": "aurora",
-      "location": "Northern United States",
-      "description": "Intense aurora visible well into the mid-latitudes of the United States.",
+      "location": "United States, Europe",
+      "description": "Aurora observed as far south as the southern United States and in central Europe.",
       "severity": "moderate"
     }
   ],
@@ -81,9 +82,12 @@
       "authors": "Knipp, D. J., Ramsay, A. C., Beard, E. D., et al.",
       "year": 2016,
       "journal": "Space Weather",
-      "keyFinding": "First detailed declassified account revealing that US Air Force scrambled nuclear-armed bombers in response to BMEWS radar jamming caused by the solar radio burst, and that ESSA space weather forecasters' identification of the solar source prevented a potential military miscalculation."
+      "keyFinding": "Participant-informed account of the May 1967 storm: BMEWS radar disruption by the record solar radio burst coincided with aircraft being readied for launch, and US Air Force (NORAD/Air Weather Service) solar forecasters identified the Sun as the likely cause; the storm led to formal Department of Defense support for space weather forecasting."
     }
   ],
-  "summary": "A major solar radio burst in May 1967 jammed US Ballistic Missile Early Warning System radars, triggering nuclear bomber scrambles under the belief of a Soviet jamming attack – one of the closest nuclear near-misses attributable to space weather.",
-  "description": "On May 23, 1967, an intense X-class solar flare unleashed a powerful broadband solar radio burst that flooded the frequency bands used by the Ballistic Missile Early Warning System (BMEWS) at its three Cold War radar sites. BMEWS controllers, detecting simultaneous jamming at all three geographically separated sites, raised the alarm of a Soviet electronic warfare attack and US Air Force Strategic Air Command placed nuclear-armed bombers on alert for launch. ESSA's Space Disturbances Laboratory forecasters, who had been tracking the extreme solar activity, urgently communicated that the interference was solar in origin – preventing what could have been a catastrophic miscalculation. The event was classified for decades, and the near-nuclear aspect was only fully declassified and published by Knipp et al. in 2016. The accompanying geomagnetic storm reached G5 intensity and caused severe HF polar communications disruptions. The event is now a central case study in space weather policy and the value of real-time solar monitoring."
+  "summary": "A major solar radio burst on 23 May 1967 disrupted all three US Ballistic Missile Early Warning System radar sites. Knipp et al. (2016) report that aircraft were readied for launch until US Air Force solar forecasters identified the Sun as the likely cause.",
+  "description": "On May 23, 1967, a sequence of flares from McMath Region 8818 produced a broadband solar radio burst (0.01–9 GHz) that interfered with the Ballistic Missile Early Warning System (BMEWS) at its three radar sites. Cold War commanders regarded full-scale jamming of surveillance sensors as a potential act of war. Knipp et al. (2016), drawing on participants' accounts, report that aircraft were readied for launch until NORAD's US Air Force solar forecasters, using Air Force solar observations, convinced decision-makers that the Sun was the likely cause, and the aircraft returned to normal alert. These participants described the episode publicly for the first time in that paper. The accompanying geomagnetic storm reached G5 intensity (Dst −387 nT on 26 May) and caused severe HF polar communications disruptions. The storm led to formal Department of Defense support for space weather forecasting.",
+  "estimatedFields": [
+    "transitHours"
+  ]
 }

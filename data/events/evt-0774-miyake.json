@@ -15,7 +15,7 @@
     {
       "type": "sep",
       "subtype": "Extreme SEP",
-      "details": "Inferred from ~14C spike of ~12‰ in tree rings worldwide; largest known cosmogenic isotope event."
+      "details": "Inferred from ~14C spike of ~12‰ in tree rings worldwide; one of the largest known cosmogenic isotope events."
     }
   ],
   "noaaGScale": null,
@@ -58,7 +58,7 @@
       "authors": "Miyake, F., Nagaya, K., Masuda, K., Nakamura, T.",
       "year": 2012,
       "journal": "Nature",
-      "keyFinding": "Identified a ~12‰ spike in Δ14C at AD 774–775, two orders of magnitude larger than any previously known solar-cycle variation."
+      "keyFinding": "Identified a ~12‰ spike in Δ14C at AD 774–775, about 20 times larger than the change attributed to ordinary solar modulation."
     },
     {
       "doi": "10.1007/s11207-019-1424-8",
@@ -69,6 +69,6 @@
       "keyFinding": "Re-examined the 'red crucifix' of 774 and concluded it was most plausibly a halo display rather than an aurora, cautioning against using it as evidence for the AD 774/775 particle event."
     }
   ],
-  "summary": "An extraordinary spike in atmospheric 14C recorded globally in tree rings points to a solar energetic particle event of unprecedented intensity around AD 774–775, far exceeding anything in the instrumental record.",
-  "description": "Dendrochronological studies of Japanese cedar trees published in 2012 revealed a ~12‰ jump in radiocarbon (14C) between the growth rings of AD 774 and 775 – roughly 20 times larger than any solar-cycle modulation. Corroborating signals in 10Be ice cores from Greenland and Antarctica confirm the cosmogenic nature of the event. Current best estimates place the required SEP fluence at S5+ levels, making this the most energetic solar particle event identified in the Holocene record. A 'red crucifix' reported in the Anglo-Saxon Chronicle for 774 is often popularly associated with the event, but recent scholarship judges it most likely an atmospheric halo rather than an aurora, so no contemporary written observation is securely linked to the event. The precise solar source mechanism (a superflare, an extreme coronal mass ejection, or a series of large flares) remains an active research question."
+  "summary": "A spike in atmospheric 14C recorded globally in tree rings points to an extreme solar energetic particle event around AD 774–775, far exceeding anything in the instrumental record.",
+  "description": "Dendrochronological studies of Japanese cedar trees published in 2012 revealed a ~12‰ jump in radiocarbon (14C) between the growth rings of AD 774 and 775, roughly 20 times larger than the change attributed to ordinary solar modulation. Corroborating signals in 10Be ice cores from Greenland and Antarctica confirm the cosmogenic nature of the event. Current best estimates place the required SEP fluence at S5+ levels, placing it among the most energetic solar particle events identified in the Holocene record. A 'red crucifix' reported in the Anglo-Saxon Chronicle for 774 is often popularly associated with the event, but recent scholarship judges it most likely an atmospheric halo rather than an aurora, so no contemporary written observation is securely linked to the event. The precise solar source mechanism (a superflare, an extreme coronal mass ejection, or a series of large flares) remains an active research question."
 }

@@ -55,7 +55,7 @@ export default function Footer() {
             Matt
           </a>
           <span className="text-foreground/40 mx-2">·</span>
-          Powered by{" "}
+          Supported by{" "}
           <a
             href="https://www.hoplonspace.com/"
             target="_blank"

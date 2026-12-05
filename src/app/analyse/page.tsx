@@ -7,7 +7,7 @@ import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 import DataExplorer from "@/components/analyse/DataExplorer";
 import type { SpaceWeatherEvent } from "@/lib/types";
-import { getEventColor, getEventSeverity, formatEventDate } from "@/lib/timeline-utils";
+import { getEventColor, getEventSeverity, formatEventDate, formatKp } from "@/lib/timeline-utils";
 import { PHENOMENON_CONFIG } from "@/lib/types";
 import { downloadSvgAsPng } from "@/lib/figure-download";
 import { Download } from "lucide-react";
@@ -358,7 +358,7 @@ function ScatterPlot({
           onClick={handleReset}
           className="absolute top-2 right-2 px-2.5 py-1 rounded-md text-[11px] uppercase tracking-wider bg-overlay/10 hover:bg-overlay/15 text-foreground/60 hover:text-foreground/80 border border-overlay/10 transition-all"
         >
-          Reset Zoom
+          Reset zoom
         </button>
       )}
       <div className="absolute bottom-14 right-2 text-[11px] text-foreground/55">
@@ -474,7 +474,7 @@ function RankingTable({
               style={{ backgroundColor: getEventColor(event) }}
             />
             <span className="text-sm text-foreground/80 flex-1">{event.name}</span>
-            <span className="text-sm font-mono text-solar">{value}</span>
+            <span className="text-sm font-mono text-solar">{sortParam === "peakKp" ? formatKp(value as number) : value}</span>
           </div>
         ))}
       </div>
@@ -503,16 +503,15 @@ export default function AnalyzePage() {
 
   return (
     <div className="h-screen w-screen flex flex-col overflow-hidden">
-      <NavBar eventCount={EVENTS.length} />
+      <NavBar />
 
       <div className="flex-1 overflow-auto p-8 space-y-6">
         <div>
           <h2 className="heading-display text-xl text-foreground mb-1">
-            Cross-Event Analytics
+            Analysis across events
           </h2>
           <p className="text-sm text-foreground/55">
-            Explore relationships between parameters across all {EVENTS.length}{" "}
-            catalogued events. Values for pre-instrumental events are published
+            Charts and statistics across all {EVENTS.length} catalogued events. Values for pre-instrumental events are published
             reconstructions (marked ≈ on event pages) and are included here.
           </p>
         </div>
@@ -590,19 +589,19 @@ export default function AnalyzePage() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
             {
-              label: "Most Severe Dst",
+              label: "Most severe Dst",
               value: `${Math.min(...EVENTS.filter((e) => e.peakDst).map((e) => e.peakDst!))} nT`,
             },
             {
               label: "Highest Kp",
-              value: `${Math.max(...EVENTS.filter((e) => e.peakKp).map((e) => e.peakKp!))}`,
+              value: formatKp(Math.max(...EVENTS.filter((e) => e.peakKp).map((e) => e.peakKp!))),
             },
             {
               label: "Fastest CME",
               value: `${Math.max(...EVENTS.filter((e) => e.cmeSpeedKmS).map((e) => e.cmeSpeedKmS!))} km/s`,
             },
             {
-              label: "Lowest Aurora Lat",
+              label: "Lowest aurora latitude",
               value: `${Math.min(...EVENTS.filter((e) => e.auroraLowestLatitude).map((e) => e.auroraLowestLatitude!))}°`,
             },
           ].map((stat) => (

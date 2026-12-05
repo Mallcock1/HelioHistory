@@ -16,29 +16,30 @@
     {
       "type": "geomag_storm",
       "subtype": "G1",
-      "details": "Minor G1 geomagnetic storm with Dst ~ −68 nT; modest by historical standards but catastrophic for newly deployed LEO satellites."
+      "details": "Two minor (G1) geomagnetic storms in succession on February 3–4, with Dst ~ −66 nT; modest by historical standards but enough to bring down newly deployed LEO satellites."
     },
     {
       "type": "cme",
-      "details": "CME from M1.1 flare on January 30; moderate speed ~600 km/s."
+      "details": "CME from M1.1 flare on January 29; moderate speed ~530 km/s."
     }
   ],
   "noaaGScale": 1,
   "noaaSScale": null,
   "noaaRScale": null,
-  "peakDst": -68,
-  "peakKp": 5,
-  "peakAp": 40,
+  "peakDst": -66,
+  "peakKp": 5.33,
+  "peakAp": 56,
   "peakAE": null,
   "flareClass": "M1.1",
-  "cmeSpeedKmS": 600,
+  "cmeSpeedKmS": 530,
+  "transitHours": 71.8,
   "solarWindSpeedPeak": 500,
   "bzMin": -10,
   "protonFluxPeak": null,
   "solarCycleNumber": 25,
   "cyclePhase": "ascending",
   "sourceActiveRegion": "AR 12936",
-  "sunspotNumberDaily": 55,
+  "sunspotNumberDaily": 100,
   "impacts": [
     {
       "sector": "satellite",
@@ -77,6 +78,6 @@
       "keyFinding": "Described the space weather environment and thermospheric response during the Starlink loss."
     }
   ],
-  "summary": "A minor G1 geomagnetic storm (Dst ~ −68 nT) on February 4, 2022 caused the loss of 38 out of 49 newly launched Starlink satellites when thermospheric heating increased drag beyond their ability to raise orbits – demonstrating that even minor storms can have catastrophic satellite impacts at low deployment altitudes.",
-  "description": "On February 3, 2022, SpaceX launched 49 Starlink satellites to an initial deployment orbit at ~210 km altitude. The following day, a minor G1 geomagnetic storm (Dst ~ −68 nT) heated the thermosphere, increasing atmospheric density by up to 60% at that altitude. The increased drag prevented 38 of the 49 satellites from raising their orbits to the operational altitude of ~550 km, and they reentered the atmosphere over the following weeks. The estimated loss was approximately $50 million. The event was remarkable because the storm was geomagnetically minor – the kind that occurs dozens of times per solar cycle – yet it had catastrophic consequences for spacecraft at the vulnerable low deployment altitude. The incident sparked significant discussion about space weather risk management for mega-constellation deployment operations and led SpaceX to modify its Starlink deployment procedures to include higher initial orbits."
+  "summary": "Minor geomagnetic storming (G1, Dst ~ −66 nT) on February 3–4, 2022 caused the loss of 38 out of 49 newly launched Starlink satellites when thermospheric heating increased drag beyond their ability to raise orbits.",
+  "description": "On February 3, 2022, SpaceX launched 49 Starlink satellites to an initial deployment orbit at ~210 km altitude. Minor (G1) geomagnetic storming on February 3–4 (Dst ~ −66 nT) heated the thermosphere; SpaceX reported that atmospheric drag was up to 50% higher than during previous launches. The increased drag prevented 38 of the 49 satellites from raising their orbits to the operational altitude of ~550 km, and they reentered the atmosphere over the following days. The estimated loss was approximately $50 million. The storm was geomagnetically minor, of a kind that occurs many times per solar cycle, but spacecraft at the low deployment altitude were vulnerable to it. The incident prompted discussion of space weather risk management for mega-constellation deployment."
 }

@@ -1,4 +1,4 @@
-<!-- Thanks for contributing to HelioHistory! -->
+
 
 ## What does this PR do?
 

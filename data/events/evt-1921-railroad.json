@@ -15,8 +15,8 @@
     {
       "type": "geomag_storm",
       "subtype": "G5",
-      "details": "Dst estimated at approximately −907 nT; the second largest geomagnetic storm in the instrumental record after 1859.",
-      "peakTime": "1921-05-15T08:00:00Z"
+      "details": "Dst estimated at approximately −907 ± 132 nT, an intensity comparable to the 1859 Carrington storm (Love et al. 2019).",
+      "peakTime": "1921-05-15T05:00:00Z"
     },
     {
       "type": "solar_flare",
@@ -47,31 +47,31 @@
     {
       "sector": "communications",
       "location": "Northeastern United States",
-      "description": "Geomagnetically induced currents disrupted railroad telegraph and signal relay systems across New York, New England, and the Midwest; the New York Central Railroad reported signal house fires near Brewster, NY.",
+      "description": "Geomagnetically induced currents disrupted railroad telegraph, telephone and signal systems across New York, New England, and the Midwest; fires were reported at railroad stations in Albany and Brewster, NY, and the Central New England Railroad station at Brewster burned down.",
       "severity": "extreme",
       "durationHours": 24
     },
     {
       "sector": "communications",
       "location": "Global",
-      "description": "Telegraph cables across the Atlantic and Pacific experienced outages; Sweden reported 2-hour interruptions to all telephone and telegraph service.",
+      "description": "Telegraph cables across the Atlantic and Pacific experienced outages; telephone and telegraph service in Sweden was widely disrupted.",
       "severity": "severe",
       "durationHours": 24
     },
     {
       "sector": "aurora",
       "location": "Samoa (~14°S geographic)",
-      "description": "Aurora borealis visible from Apia, Western Samoa (~14°S geographic, equatorward of 20° magnetic latitude), one of the lowest-latitude confirmed aurora sightings on record.",
+      "description": "Aurora reported by observatory staff at Apia, Western Samoa (~14°S geographic, ~13° geomagnetic latitude), one of the lowest-latitude aurora reports on record; Silverman & Cliver (2001) found it credible but hard to reconcile with the ~30° limit of other sightings.",
       "severity": "extreme"
     },
     {
       "sector": "power",
       "location": "United States",
-      "description": "Electrical disturbances reported in power distribution systems in multiple US cities; fuses blown in electrical equipment.",
-      "severity": "moderate"
+      "description": "One report of damage to an electric-power system (New Ulm, Minnesota); the burned fuses and other equipment damage reported elsewhere were on telegraph and telephone systems.",
+      "severity": "minor"
     }
   ],
-  "auroraLowestLatitude": 20,
+  "auroraLowestLatitude": 13,
   "timeSeries": [],
   "images": [],
   "papers": [
@@ -100,8 +100,8 @@
       "keyFinding": "Reviewed the technological impacts of the May 1921 storm as an exemplar of a dangerous space weather event for modern risk planning."
     }
   ],
-  "summary": "The May 1921 geomagnetic storm, with a peak Dst of approximately −907 nT, is the second most intense storm in the instrumental record, setting telegraph relay stations ablaze and producing aurora visible from Samoa at just 14° S latitude.",
-  "description": "During May 13–15, 1921, a powerful sequence of solar eruptions drove an extreme geomagnetic storm that overwhelmed telegraph and early electrical systems across North America and Europe. Geomagnetically induced currents (GICs) were strong enough to ignite fires in railroad signal relay stations in New York State, with the most dramatic reports coming from near Brewster, New York, where the signal house burned. In Sweden, all telephone and telegraph service was interrupted for nearly two hours. The storm's Dst has been estimated at −907 nT from the Apia (Western Samoa) magnetogram – the most equatorial observatory that recorded the event – making it the second largest storm after 1859. Aurora was observed from Samoa at approximately 14° S geographic latitude, one of the lowest confirmed latitudes for aurora in the historical record. The storm occurred during the descending phase of Solar Cycle 15 (which peaked in 1917).",
+  "summary": "The May 1921 geomagnetic storm, with a peak Dst of approximately −907 nT, is among the most intense storms in the instrumental record, comparable to the 1859 Carrington storm. It started fires at railroad and telephone facilities and produced an aurora reported from Samoa at about 14° S.",
+  "description": "During May 13–15, 1921, a sequence of solar eruptions drove an extreme geomagnetic storm that disrupted telegraph and telephone systems across North America and Europe. Geomagnetically induced currents (GICs) started fires at railroad stations in New York State; the Central New England Railroad station at Brewster, New York, burned down. In Sweden, telephone and telegraph service was widely disrupted. Love et al. (2019) estimated the storm's Dst at −907 ± 132 nT from low-latitude magnetograms, comparable to the 1859 Carrington storm. Aurora was reported from Samoa at approximately 14° S geographic latitude (about 13° geomagnetic), one of the lowest latitudes reported for aurora in the historical record. The storm occurred during the descending phase of Solar Cycle 15 (which peaked in 1917).",
   "estimatedFields": [
     "peakDst",
     "peakKp",

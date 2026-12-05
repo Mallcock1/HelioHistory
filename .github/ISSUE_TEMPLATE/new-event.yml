@@ -6,8 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for proposing an event! Sourcing is required — please include
-        references for the key figures. You can also open a pull request
+        Please include references for the key figures. You can also open a pull request
         directly with a `data/events/<id>.json` file (see CONTRIBUTING.md).
   - type: input
     id: name

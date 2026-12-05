@@ -3,71 +3,31 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
+import { BRAND_MARK_SVG, BRAND_MARK_VIEWBOX } from "@/lib/brand-mark";
 import { useTheme } from "@/lib/theme";
-import { EVENTS } from "@/data/events";
-import { dateToYear, formatYear } from "@/lib/timeline-utils";
-
-const COVERAGE = `${formatYear(Math.min(...EVENTS.map((e) => dateToYear(e.startDate))))} – present`;
 
 const NAV_ITEMS = [
   { href: "/", label: "Timeline" },
-  { href: "/events", label: "Events" },
+  { href: "/events", label: "Table" },
   { href: "/analyse", label: "Analyse" },
   { href: "/compare", label: "Compare" },
   { href: "/about", label: "About" },
 ];
 
-function SunIcon({ className }: { className?: string }) {
+function BrandMark({ className }: { className?: string }) {
   return (
     <svg
-      viewBox="0 0 40 40"
+      viewBox={BRAND_MARK_VIEWBOX}
       fill="none"
       className={className}
-    >
-      {/* Outer corona glow */}
-      <circle cx="20" cy="20" r="18" fill="url(#corona)" opacity="0.3" />
-      {/* Inner sun body */}
-      <circle cx="20" cy="20" r="12" fill="url(#sunBody)" />
-      {/* Bright core */}
-      <circle cx="20" cy="20" r="6" fill="url(#sunCore)" />
-      {/* Corona rays */}
-      {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
-        <line
-          key={angle}
-          x1="20"
-          y1="20"
-          x2={20 + 18 * Math.cos((angle * Math.PI) / 180)}
-          y2={20 + 18 * Math.sin((angle * Math.PI) / 180)}
-          stroke="url(#rayGrad)"
-          strokeWidth={angle % 90 === 0 ? 1.5 : 0.8}
-          strokeLinecap="round"
-          opacity={angle % 90 === 0 ? 0.6 : 0.3}
-        />
-      ))}
-      <defs>
-        <radialGradient id="corona">
-          <stop offset="0%" stopColor="#f59e0b" />
-          <stop offset="100%" stopColor="#f59e0b" stopOpacity="0" />
-        </radialGradient>
-        <radialGradient id="sunBody">
-          <stop offset="0%" stopColor="#fbbf24" />
-          <stop offset="60%" stopColor="#f59e0b" />
-          <stop offset="100%" stopColor="#d97706" />
-        </radialGradient>
-        <radialGradient id="sunCore">
-          <stop offset="0%" stopColor="#fef3c7" />
-          <stop offset="100%" stopColor="#fbbf24" stopOpacity="0.6" />
-        </radialGradient>
-        <linearGradient id="rayGrad">
-          <stop offset="0%" stopColor="#f59e0b" />
-          <stop offset="100%" stopColor="#f59e0b" stopOpacity="0" />
-        </linearGradient>
-      </defs>
-    </svg>
+      aria-hidden="true"
+      // Static constant from src/lib/brand-mark.ts, shared with the favicon build.
+      dangerouslySetInnerHTML={{ __html: BRAND_MARK_SVG }}
+    />
   );
 }
 
-export default function NavBar({ eventCount }: { eventCount: number }) {
+export default function NavBar() {
   const pathname = usePathname();
   const { toggleTheme, isDark } = useTheme();
 
@@ -77,7 +37,7 @@ export default function NavBar({ eventCount }: { eventCount: number }) {
         <Link href="/" className="flex items-center gap-3 group">
           <div className="relative w-9 h-9 flex items-center justify-center">
             <div className="absolute inset-0 rounded-full bg-solar/20 blur-md group-hover:bg-solar/30 transition-colors" />
-            <SunIcon className="w-9 h-9 relative" />
+            <BrandMark className="w-9 h-9 relative" />
           </div>
           <div className="flex flex-col">
             <h1 className="heading-display text-[15px] text-foreground tracking-wide leading-tight">
@@ -108,10 +68,6 @@ export default function NavBar({ eventCount }: { eventCount: number }) {
       </div>
 
       <div className="flex items-center gap-5 text-[12px] text-foreground/55">
-        <span className="font-mono tracking-wide">{eventCount} events catalogued</span>
-        <span className="w-px h-3 bg-overlay/10" />
-        <span className="tracking-wider">{COVERAGE}</span>
-        <span className="w-px h-3 bg-overlay/10" />
         <button
           onClick={toggleTheme}
           className="bg-overlay/5 hover:bg-overlay/10 rounded-md p-1.5 transition-colors"

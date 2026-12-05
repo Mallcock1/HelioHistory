@@ -7,10 +7,10 @@
     "1582 Red Aurora Event",
     "1582 Great Aurora"
   ],
-  "startDate": "1582-03-08",
+  "startDate": "1582-03-06",
   "peakDate": "1582-03-08",
-  "endDate": "1582-03-10",
-  "durationHours": 48,
+  "endDate": "1582-03-09",
+  "durationHours": 72,
   "phenomena": [
     {
       "type": "geomag_storm",
@@ -38,7 +38,7 @@
     {
       "sector": "aurora",
       "location": "Europe, Japan, China, Korea",
-      "description": "Extraordinary red aurora observed across Europe (Portugal, Spain, Germany, Flanders) and independently in Japan, China, and Korea, indicating visibility at magnetic latitudes below 30°.",
+      "description": "Red aurora observed across Europe (Portugal, Spain, Germany, Flanders) and independently in Japan, China, and Korea, with visibility down to 28.8° magnetic latitude.",
       "severity": "extreme"
     },
     {
@@ -48,7 +48,7 @@
       "severity": "moderate"
     }
   ],
-  "auroraLowestLatitude": 28,
+  "auroraLowestLatitude": 28.8,
   "timeSeries": [],
   "images": [],
   "papers": [
@@ -69,8 +69,8 @@
       "keyFinding": "Presented Portuguese eyewitness accounts of the 1582 display, extending its documented low-latitude visibility in Europe."
     }
   ],
-  "summary": "A major geomagnetic storm on March 8, 1582 produced spectacular red aurora observed simultaneously across Europe and East Asia, with visibility at magnetic latitudes below 30°, making it one of the most extreme pre-instrumental space weather events.",
-  "description": "Historical records from Portugal, Spain, Germany, Flanders, Japan, China, and Korea describe a vivid red aurora on March 8, 1582 that lasted at least two nights. European observers noted 'fire in the heavens' and 'blood-red vapors', while East Asian court records documented similar phenomena. The simultaneous observation across two continents at low magnetic latitudes confirms the event's extreme intensity, placing it among the strongest known historical geomagnetic storms. Hayakawa et al. (2020) compiled and cross-referenced these records, demonstrating that pre-telescopic era observations can provide valuable constraints on the occurrence rate of extreme space weather events.",
+  "summary": "A severe geomagnetic storm on 6–8 March 1582 produced red aurora seen in Europe and, on 8 March, in East Asia, with visibility down to 28.8° magnetic latitude.",
+  "description": "Historical records from Portugal, Spain, Germany, Flanders, Japan, China, and Korea describe red aurora on 6–8 March 1582; the storm lasted at least three days, with the aurora at mid-latitudes on the first two nights and reaching low latitudes in East Asia on 8 March. European observers noted 'fire in the heavens' and 'blood-red vapors', while East Asian court records documented similar phenomena. Hattori, Hayakawa and Ebihara (2019) found auroral visibility down to 28.8° magnetic latitude and estimated the equatorward boundary of the auroral oval at 33.0° invariant latitude, comparable to the great storms of September 1909 and March 1989. Portuguese accounts from Lisbon (Sánchez Carrasco and Vaquero 2020) describe the display on three consecutive nights.",
   "estimatedFields": [
     "noaaGScale"
   ]

@@ -19,7 +19,7 @@
     },
     {
       "type": "radio_blackout",
-      "details": "Severe HF radio blackouts caused military communication disruptions during a critical phase of World War II."
+      "details": "Severe disruption of short-wave (HF) radio, including military communications, during World War II."
     }
   ],
   "noaaGScale": 5,
@@ -27,10 +27,11 @@
   "noaaRScale": null,
   "peakDst": -373,
   "peakKp": 9,
-  "peakAp": null,
+  "peakAp": 400,
   "peakAE": null,
   "flareClass": null,
-  "cmeSpeedKmS": null,
+  "cmeSpeedKmS": 2117,
+  "transitHours": 19.8,
   "solarWindSpeedPeak": null,
   "bzMin": null,
   "protonFluxPeak": null,
@@ -41,20 +42,20 @@
   "impacts": [
     {
       "sector": "military",
-      "location": "Global",
-      "description": "Severe radio disruptions during WWII caused confusion among military forces in the European and Pacific theaters; some Allied commanders initially suspected enemy jamming of communications.",
+      "location": "North Atlantic",
+      "description": "Short-wave radio reception failed aboard the German U-boat U-74 as its wolf pack attacked convoy SC-44 east of Greenland, so its commander could not tell whether his messages reached the other boats; the aurora lit the convoy during the attack, in which the corvette HMCS Lévis was sunk (Love & Coïsson 2016).",
       "severity": "severe"
     },
     {
       "sector": "communications",
       "location": "Global",
-      "description": "Widespread HF radio blackouts disrupted both civilian and military communications; transatlantic radio links were intermittently unavailable.",
+      "description": "Widespread HF radio interference disrupted both civilian and military communications.",
       "severity": "severe"
     },
     {
       "sector": "aurora",
       "location": "Global",
-      "description": "Aurora visible at low latitudes; wartime blackout conditions meant many observers in Europe had unusually dark skies to witness the display.",
+      "description": "Aurora seen across the United States (including New Mexico) and over wartime Europe.",
       "severity": "moderate"
     }
   ],
@@ -77,11 +78,21 @@
       "year": 2016,
       "journal": "Eos",
       "keyFinding": "Retrospective of the September 1941 storm in its wartime context, including radio disruption and low-latitude aurora, and its magnetic intensity."
+    },
+    {
+      "doi": "10.1007/s41116-022-00033-8",
+      "title": "Extreme solar events",
+      "authors": "Cliver, E. W., Schrijver, C. J., Shibata, K., Usoskin, I. G.",
+      "year": 2022,
+      "journal": "Living Reviews in Solar Physics",
+      "keyFinding": "Table 5 (fast-transit events, reproduced from Gopalswamy et al. 2005) lists a flare-to-sudden-commencement transit of 19.8 h and an inferred CME speed of 2,117 km/s for this event."
     }
   ],
-  "summary": "The September 1941 geomagnetic storms occurred during World War II, causing severe radio disruptions that confused Allied military communications – some commanders initially suspected enemy jamming – while producing aurora visible at low latitudes.",
-  "description": "In September 1941, during the descending phase of Solar Cycle 17, a series of geomagnetic storms struck Earth at a critical period of World War II. The strongest storm on September 18–19 reached an estimated Dst of approximately −373 nT. The severe HF radio blackouts disrupted military communications on multiple fronts; some Allied commanders reportedly suspected enemy jamming before the solar origin was recognised. The wartime blackout conditions in Europe ironically provided excellent viewing conditions for the resulting aurora. The event highlights the military significance of space weather, a concern that would become more prominent during the Cold War era.",
+  "summary": "The September 1941 geomagnetic storms occurred during World War II, disrupting military and civilian radio and producing aurora seen across the United States and Europe.",
+  "description": "In September 1941, during the descending phase of Solar Cycle 17 and in the middle of World War II, a series of geomagnetic storms struck Earth. The strongest, on September 18–19, reached an estimated Dst of approximately −373 nT; the Cheltenham observatory recorded K = 9 in six three-hour intervals (Love & Coïsson 2016). Short-wave radio was severely disrupted. In the North Atlantic the aurora lit convoy SC-44 as German U-boats attacked it, while U-74's commander lost radio contact with the rest of his wolf pack. Aurora was also seen across the United States and over Europe.",
   "estimatedFields": [
-    "peakDst"
+    "peakDst",
+    "cmeSpeedKmS",
+    "transitHours"
   ]
 }

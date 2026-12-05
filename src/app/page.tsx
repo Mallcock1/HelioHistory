@@ -79,7 +79,7 @@ export default function Home() {
       className="h-screen w-screen flex flex-col overflow-hidden relative"
       onMouseMove={(e) => setMousePos({ x: e.clientX, y: e.clientY })}
     >
-      <NavBar eventCount={filteredEvents.length} />
+      <NavBar />
 
       {/* Timeline */}
       <main className="flex-1 relative overflow-hidden">

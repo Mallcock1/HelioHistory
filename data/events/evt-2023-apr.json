@@ -15,7 +15,7 @@
     {
       "type": "geomag_storm",
       "subtype": "G4",
-      "details": "Strong G4 geomagnetic storm with Dst ~ −212 nT; the strongest storm of Solar Cycle 25 prior to the May 2024 Gannon superstorm."
+      "details": "Severe (G4) geomagnetic storm with Dst ~ −213 nT; the strongest storm of Solar Cycle 25 prior to the May 2024 Gannon superstorm."
     },
     {
       "type": "cme",
@@ -25,19 +25,20 @@
   "noaaGScale": 4,
   "noaaSScale": null,
   "noaaRScale": null,
-  "peakDst": -212,
-  "peakKp": 8,
-  "peakAp": 100,
+  "peakDst": -213,
+  "peakKp": 8.33,
+  "peakAp": 236,
   "peakAE": null,
   "flareClass": null,
-  "cmeSpeedKmS": 800,
+  "cmeSpeedKmS": 1284,
+  "transitHours": 47.9,
   "solarWindSpeedPeak": 650,
   "bzMin": -25,
   "protonFluxPeak": null,
   "solarCycleNumber": 25,
   "cyclePhase": "ascending",
   "sourceActiveRegion": null,
-  "sunspotNumberDaily": 120,
+  "sunspotNumberDaily": 73,
   "impacts": [
     {
       "sector": "aurora",
@@ -79,6 +80,6 @@
       "keyFinding": "Observations and modelling of the ionospheric response to the 23–24 April 2023 G4 storm."
     }
   ],
-  "summary": "The April 2023 geomagnetic storm (Dst ~ −212 nT) was the strongest event of Solar Cycle 25 prior to the May 2024 Gannon superstorm, producing aurora at mid-latitudes and providing further evidence that SC25 was significantly exceeding initial weak-cycle forecasts.",
-  "description": "On April 23–24, 2023, a strong G4 geomagnetic storm drove the Dst index to approximately −212 nT during the ascending phase of Solar Cycle 25. The storm produced aurora visible from the northern United States, the UK, and northern Europe, generating substantial public interest in space weather. GPS/GNSS systems experienced positioning degradation, and satellite operators adjusted their operations for the enhanced drag environment. The event was significant as the strongest storm of SC25 up to that point, confirming that the solar cycle was tracking well above the initial consensus prediction of a weak cycle similar to SC24. The April 2023 storm was a precursor to the even more intense activity that would culminate in the May 2024 Gannon superstorm."
+  "summary": "The April 2023 geomagnetic storm (Dst ~ −213 nT) was the strongest of Solar Cycle 25 before the May 2024 Gannon superstorm and produced aurora at mid-latitudes.",
+  "description": "A severe (G4) geomagnetic storm on April 23–24, 2023, during the ascending phase of Solar Cycle 25, drove the Dst index to approximately −213 nT. The storm produced aurora visible from the northern United States, the UK, and northern Europe, generating substantial public interest in space weather. GPS/GNSS systems experienced positioning degradation, and satellite operators adjusted their operations for the enhanced drag environment. It was the strongest storm of SC25 up to that point."
 }
